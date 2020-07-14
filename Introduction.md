@@ -1,12 +1,14 @@
+MetaOmGraph User Guide
 ---
+
 Author:
-- |
-  Urminder Singh and Eve Syrkin Wurtele\
-  Bioinformatics and Computational Biology,\
-  Center for Metabolic Biology,\
-  and Genetics, Development, and Cell Biology\
-  Iowa State University
-Title: MetaOmGraph User Guide
+- 
+  <div align="center"> Urminder Singh and Eve Syrkin Wurtele</div>
+  <div align="center">Bioinformatics and Computational Biology,</div>
+  <div align="center">Center for Metabolic Biology,</div>
+  <div align="center">and Genetics, Development, and Cell Biology </div>
+ <div align="center"> Iowa State University</div>
+
 ---
 
 **MOG is straightforward to use.** **(Left)** Colleague Dr. Nemi Wurtele
@@ -26,16 +28,16 @@ Introduction
 
 MetaOmGraph (**MOG**) is user-centered software written in Java to
 interactively explore and visualize large datasets. MOG can handle big
-datasets by efficient handling of data files. This is achieved via a
+datasets by an efficient handling of data files. This is achieved via a
 combination of data indexing and buffering schemes.
 
 MOG is specialized for biological expression datasets, and it is
 designed to be flexible to accommodate different types of data (e.g.,
-taxes, finances, sports, revenues). MOG allows a user to analyse the
+taxes, finances, sports, revenues). MOG allows a user to analyze the
 data and its underlying metadata together; this adds another dimension
 to the analyses and provides flexibility in data exploration. It
 combines the ability to handle very large heterogeneous data sets in
-real time with statistical analysis, list-making, and visualization
+real-time with statistical analysis, list-making, and visualization
 capabilities. It also provides an interface to the R statistical
 platform, enabling use of the full range of R's statistical and
 visualization capabilities for smaller-data analysis.
@@ -47,7 +49,7 @@ How to use this guide
 ---------------------
 
 MOG is an interactive software with lots of functionality and a fairly
-simple and intuitive GUI. First-time users are encouraged to read thesection,
+simple and intuitive GUI. First-time users are encouraged to read the section,
 which describes how to get started with MOG. Users seeking help with
 specific topics can directly proceed to that section. We have several
 large projects for particular organisms (*A thaliana*, human, yeast,
@@ -71,7 +73,7 @@ License
 This work is licensed under the [MIT
 license](https://github.com/urmi-21/MetaOmGraph/blob/master/LICENSE).
 
-Glossary {#glossary .unnumbered}
+Glossary
 ========
 
 **Feature**
