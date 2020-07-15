@@ -1,0 +1,187 @@
+Sort, subset, transform, analyze, and reorder the Data
+======================================================
+
+MOG's data-metadata linkage enables it to map each data point in the
+data file to a vector of metadata terms associated with the samples.
+Such mapping transforms a two-dimensional data file into a virtually
+the multidimensional dataset that can be explored from different
+perspectives.
+
+MOG links the two data components virtually upon parsing the data and
+metadata files. This means that manipulating the samples through the
+metadata table or metadata tree will also affect the feature data. E.g.,
+if a user analyzes a subset of RNA-Seq samples, the Pearson correlation
+between two genes will change according to their values in that subset.
+
+Choosing the Replicate Column
+-----------------------------
+
+MOG keeps a variable called \"Replicate column\" which stores a chosen
+factor (or column), from the sample metadata, by the user. This column
+is then used in plotting average values (by averaging over the
+replicates) or for defining blocks for the permutation test. By default,
+the replicate column is chosen to be the one which is at the topmost
+level in the hierarchical structure defined by the user (see ). A
+replicate column could be changed via the .
+
+Transform Data
+--------------
+
+MOG has options to apply commonly-used transformations to the data.
+Apply a data transformation by:
+
+1.  From the \"Parent Window Menubar\", CLICK \"Edit $->$ Transform
+    Data\"
+
+2.  Choose a data transform (e.g., log2). After the transformation is
+    applied, all subsequent analysis/visualizations will use the
+    transformed data.
+
+Feature Lists
+-------------
+
+The features in the data file can be arranged into virtual subsets
+(lists). This allows for easy access to features of interest. For
+example, from a RNA-Seq dataset of human disease, the user can make a
+list of all the genes up-regulated in breast cancer.
+
+### Create a New List
+
+1.  From the , select the rows to be included in the list.
+
+    (This is just one way to make a list. Lists can also be created from
+    imported texts files, or after statistical analyses (e.g., see ).)
+
+2.  In the List Panel ( to left of the ), CLICK the **+** icon (\"Create
+    New List\").
+
+3.  A \"Create New List\" panel will be displayed. The table on the
+    right (\"In List\") displays the features of the new list; the table
+    on the left (\"Not In List\") displays left-out features. This panel
+    allows a user to add or remove features from the list. Users can
+    search features by CLICKing the \"Search\" button at top of each
+    table.
+
+    Once you're done, CLICK \"Create\".
+    [\[CreatelistPanel\]]{#CreatelistPanel label="CreatelistPanel"}
+
+4.  Enter a name and CLICK \"OK\" to save the list.
+
+5.  The new list will be added to the List Panel.
+
+### Edit a List
+
+1.  In the List Panel ( to left of the ), select the list to be edited.
+
+2.  CLICK the \"Edit List\" Button.
+
+3.  A \"Create New List\" panel will be displayed. Using this panel, the
+    list can be edited as describe in Step
+    [\[CreatelistPanel\]](#CreatelistPanel){reference-type="ref"
+    reference="CreatelistPanel"} of creating a new list. After editing
+    the list CLICK OK to save the changes.
+
+### Delete a List
+
+1.  In the list panel (left of ), select the list to be deleted.
+
+2.  CLICK the **-** icon (\"Delete List\") and CLICK \"OK\" when asked
+    for confirmation.
+
+### Renaming List
+
+To rename an existing list perform the following steps:
+
+1.  In the list panel located in the left of , select the list to be
+    renamed (mylist in this example).
+
+2.  CLICK the \"Rename List\" icon and enter a new name.
+
+Search or Filter Sample Metadata 
+--------------------------------
+
+The search and filter operations allow the user to choose or exclude
+samples for analysis or visualization. For example, for a human RNA-Seq
+project, the user may want to analyze only the samples from liver
+tissue. The filtered-out samples will be excluded from any subsequent
+analyses done with MOG; they are not forever gone, a user can include
+them back in.
+
+### Search Sample Metadata
+
+MOG allows a user to search the sample metadata using queries
+constructed via the \"Metadata Search\"
+panel[5.4.2](#MDsearchPanel){reference-type="ref"
+reference="MDsearchPanel"}. This panel allows a user to interactively
+create complex search queries by combining simple queries.
+
+To search metadata:
+
+1.  From the or pane select \"Search\" from the menubar.
+
+2.  A will be displayed. Create the search query in the \"Metadata
+    Search\" panel (see Section
+    [5.4.2](#MDsearchPanel){reference-type="ref"
+    reference="MDsearchPanel"}). and press OK.
+
+3.  The search results will be highlighted in the Sample Metadata Table
+    or the Sample Metadata Tree.
+
+### Metadata Search Panel {#MDsearchPanel}
+
+![Metadata Search Panel. ](figs/MetadataSearchPanel.png){#MDSP
+width="0.9\\linewidth" height="0.4\\linewidth"}
+
+The \"Metadata Search\" panel allows a user to enter search queries to
+search the metadata. It is divided into a query component (left) and a
+query construction component (right).
+
+-   "Query" panel\
+
+    The \"Query\" panel shows the saved queries. A query can be saved or
+    removed by CLICKing the icons at the top. DOUBLE CLICKing an
+    existing query loads that query to the "Query Construction" panel.
+
+-   "Query Construction" panel\
+
+    The "Query Construction" panel is where the query is constructed.
+    Each row represents a single query. Multiple queries could be
+    combined using the top radio buttons which can match all of the
+    queries or match at least one of the query. CLICK the More button to
+    add more search queries and Fewer to remove queries starting from
+    the bottom.
+
+    **TIPS**: Pay attention to whether the \"match all\", or \"match
+    any\" button is selected. Don't forget to save the search terms if
+    you wish to use them again or keep a record of them.
+
+### Filter Samples
+
+Samples in a project can be filtered-out *temporarily*. After filtering,
+the MOG Sample Metadata Tree and Sample Metadata Table will display only
+the included samples. All subsequent analysis will be limited to the
+included samples.
+
+To filter samples:
+
+1.  In select \"Edit$->$ Filter $->$ By Row\" from the Menubar. There
+    are four filter options:
+
+    1.  **Filter Selected Rows**: Filters selected rows (samples) in the
+        metadata table. The user can specify to either keep or remove
+        samples from the current filter.
+
+    2.  **Filter Last Searched**: The most recently selected samples
+        (highlighted due to the search operation) are shown. The user
+        can specify to either keep or remove samples.
+
+    3.  **Advance Filter**: This option will open the (described
+        below)from which users can interactively filter samples.
+        **Note** the same can be accessed from the \"Parent window's
+        menubar\" by CLICKing \"Edit $->$ Manage Samples\".
+
+    4.  **Reset**: This will reset the filter applied on the metadata
+        and re-include all samples in the project.
+
+2.  Once a filter is applied to sample metadata the sample metadata
+    table and sample metadata tree will reflect those changes.
