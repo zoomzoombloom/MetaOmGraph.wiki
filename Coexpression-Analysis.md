@@ -1,0 +1,119 @@
+
+### P-value computation for correlations
+
+MOG applies a permutation test to compute the p-values for correlations.
+MOG uses multithreading to speed-up this intensive computation,
+processing each permuted dataset in parallel (Algorithm
+[\[alg1\]](#alg1){reference-type="ref" reference="alg1"}). MOG provides
+Bonferroni corrections and Benjamini--Hochberg (BH) corrections to
+adjust the p-values for multiple comparisons.
+
+[\[alg1\]]{#alg1 label="alg1"} ***---table insert here***
+
+For permutation ([\[permuteData\]](#permuteData){reference-type="ref"
+reference="permuteData"} (Algorithm
+[\[alg1\]](#alg1){reference-type="ref" reference="alg1"}) ***insert refrence***
+the user can
+select blocks to permute the data, such that the data in the blocks are
+exchangeable under the null hypothesis. The blocks are determined by the
+expeimental design. For, example if the metadata is structured in the
+tree of Figure [\[treeEG\]](#treeEG){reference-type="ref"
+reference="treeEG"}, the user may choose to permute data only within
+samples. MOG keeps a variable called \"Replicate column\" which stores a
+chosen factor, from the sample metadata, by the user (see Section
+[5.1](#SecRepsCol){reference-type="ref" reference="SecRepsCol"}).
+
+Correlation Matrices
+--------------------
+
+![Selecting Pearson correlation matrix. ](figs/corrMat.png){#corrMat
+width="0.5\\linewidth" height="0.2\\linewidth"}
+
+Pairwise matrices of correlations of each feature to each other feature
+serve as the basis for clustering. This has been implemented for Pearson
+and Spearman correlations.
+
+1.  To compute Pearson Correlation matrix: Select \"Differential
+    correlation\" option through "Statistical Analysis $->$ Correlation
+    $->$ Pearson correlation matrix (see Figure
+    [12](#corrMat){reference-type="ref" reference="corrMat"}).
+
+2.  To compute Pearson Correlation matrix: Select \"Differential
+    correlation\" option through "Statistical Analysis $->$ Correlation
+    $->$ Spearman correlation matrix.
+
+3.  Enter file name to save the results.
+
+**Note:** Computing all pairwise correlations for thousands of features
+can take significant time (minutes) depending on the number of samples.
+To compute pairwise correlations for only a given set of features, make
+a list of those features and select that list before the analysis (see
+).
+
+### Differential Correlation Analysis
+
+![Selecting differential correlation. ](figs/diffCorr.png){#diffCorr
+width="0.5\\linewidth" height="0.2\\linewidth"}
+
+MOG can test whether features are differentially correlated between two
+groups using Fisher transformation method. Differential correlations
+means that the patterns of coexpression in a group of samples differs
+from that in a different group of samples. Features with differential
+correlation may reveal changes in biological interactions under
+different sets of conditions.
+
+To compute differential correlation for a given feature under between
+two groups of samples:
+
+1.  Select \"Differential correlation\" option through "Statistical
+    Analysis $->$ Correlation $->$ Differential correlation $->$ New
+    Differential Correlation (see Figure
+    [13](#diffCorr){reference-type="ref" reference="diffCorr"}).
+
+2.  A dialog identical to will appear.
+
+3.  Add samples to the groups (see ).
+
+4.  CLICK OK. The results will be displayed in a new window.
+
+To compute differential correlation from existing Pearson's correlation
+columns:
+
+1.  Select \"Differential correlation\" option through "Statistical
+    Analysis $->$ Correlation $->$ Differential correlation $->$ From
+    Existing Columns (see Figure [13](#diffCorr){reference-type="ref"
+    reference="diffCorr"}).
+
+2.  Select the first correlation column and enter *N1* which is the
+    number of samples used in the calculation.
+
+3.  Select the second correlation column and enter *N2* which is the
+    number of samples used in the calculation.
+
+4.  The results will be displayed in a new window.
+
+**Note:** Because the goal of finding differential correlation is to
+identify if the correlations of a feature with other features changes
+over different groups, the user must carefully choose the correlation
+columns (which contains the correlation of a feature with other features
+under different samples) and enter the correct group sizes. The
+interpretation of the results is up to the user.
+
+Correlation Between Samples {#sampleCorr}
+---------------------------
+
+Correlation between samples can reveal how similar various different
+samples are to one another other. This can be helpful in revealing
+similarity between samples from different biological groups and
+evaluating the importance of technical effects. It also can determine
+whether a set of \"replicates\" are similar or very diverse
+
+To find the correlation between selected samples:
+
+1.  In the , select the required rows (each row represents a sample).
+
+2.  In the menubar, select the \"Analyze\" option and choose appropriate
+    method.
+
+3.  The results are displayed in a new window. The results could be
+    saved to file by going to File $->$ Export.
