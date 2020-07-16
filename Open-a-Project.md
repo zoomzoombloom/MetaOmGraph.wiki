@@ -12,5 +12,3 @@ window will open.
 CURRENT PROJECTS. We have placed large, pre-made projects on the website
 for your use. These include: human, yeast, and Arabidopsis RNA-Seq data
 and metadata; Arabidopsis microarray data and metadata; and more (See ).
-
-The Main MOG GUI: Window to Data Analysis
