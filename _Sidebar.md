@@ -1,7 +1,7 @@
 # Overview
 ### [1. Introduction](Introduction)	 
 
-### [2. THE BASICS: Downloading and Using MOG](The-Basics:-Downloading--Using#the-basics-downloading-and-using-mog)	
+### [2. THE BASICS: Downloading and Using MOG](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Basics:-Downloading--Using#the-basics-downloading-and-using-mog)	
 
  [3. Open a Project](Open a Project)
 
