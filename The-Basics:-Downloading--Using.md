@@ -1,4 +1,4 @@
-THE BASICS: Downloading and Using MOG {#getstarted}
+THE BASICS: Downloading and Using MOG
 =====================================
 
 ### System Requirements
