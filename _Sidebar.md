@@ -1,7 +1,7 @@
 # Overview
-### [1.Introduction](Introduction)	 
+### [1. Introduction](Introduction)	 
 
- [THE BASICS: Downloading and Using MOG](The_Basics:_Downloading_Using)	
+### [THE BASICS: Downloading and Using MOG](The_Basics:_Downloading__Using)	
 
  [3. Open a Project](Open a Project)
 
