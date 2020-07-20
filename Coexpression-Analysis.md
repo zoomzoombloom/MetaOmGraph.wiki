@@ -1,4 +1,3 @@
-
 ### P-value computation for correlations
 
 MOG applies a permutation test to compute the p-values for correlations.
@@ -34,13 +33,13 @@ serve as the basis for clustering. This has been implemented for Pearson
 and Spearman correlations.
 
 1.  To compute Pearson Correlation matrix: Select \"Differential
-    correlation\" option through "Statistical Analysis $->$ Correlation
-    $->$ Pearson correlation matrix (see Figure
+    correlation\" option through "Statistical Analysis --> Correlation
+    --> Pearson correlation matrix (see Figure
     [12](#corrMat){reference-type="ref" reference="corrMat"}).
 
-2.  To compute Pearson Correlation matrix: Select \"Differential
-    correlation\" option through "Statistical Analysis $->$ Correlation
-    $->$ Spearman correlation matrix.
+2.  To compute Pearson Correlation matrix: Select "Differential
+    correlation" option through "Statistical Analysis --> Correlation
+    --> Spearman correlation matrix.
 
 3.  Enter file name to save the results.
 
