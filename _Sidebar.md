@@ -1,9 +1,10 @@
 # Overview
 ### [1.Introduction](Introduction)	 
 
- [The Basics: Downloading Using] (The BASICS)	
+ [THE BASICS: Downloading and Using MOG](The_Basics:_Downloading_Using)	
 
  [3. Open a Project](Open a Project)
+
  [ 4. The Main MOG GUI] (The Main MOG GUI: Window to Data Analysis)	
 
 
