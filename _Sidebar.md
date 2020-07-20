@@ -1,18 +1,20 @@
 # Overview
-### [Quick start](Quick-start)	 
+### [1.Introduction](Introduction)	 
 
- [Examples](Examples)	
+ [The Basics: Downloading Using] (The BASICS)	
 
- [Features](Features)	
+ [3. Open a Project](Open a Project)
+ [ 4. The Main MOG GUI] (The Main MOG GUI: Window to Data Analysis)	
 
-# Test Design	
+
+# The BASICS
  [Interfaces](Interfaces)
 
  [XML specification](XML-specification)	
 
  [Test_create tool](Test_create-tool)	
 
-# Running a test	
+# The Main MOG GUI	
  [Local test](Local-test)	
 
  [Remote test](Remote-test)	
@@ -20,10 +22,4 @@
  [Pooling tests](Pooling-tests)	
 
  [Sample rate](Sample-rate)	
-
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
-
   
