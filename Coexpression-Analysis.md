@@ -1,6 +1,72 @@
+Multiple methods are implemented in MOG to find correlations and
+associations among features or samples.
+
+All methods statistical methods are accessed by CLICKing
+
+Statistical analysis button in the menubar of the ***(a reference to "Feature metadata" pane.)***
+
+The \"Analyze\" button in the menubar of the displays the options
+available to calculate statistical associations between and among
+samples.
+
+*Coexpression methods implemented in MOG:*
+
+Pearson Correlation
+
+:   detects the linear dependency between two variables $X$ and $Y$.
+
+Spearman Correlation
+
+:   coefficient measures monotonic relationships between two variables
+    $X$ and $Y$.
+
+Mutual Information
+
+:   \(MI\) quantifies the amount of information shared between two
+    random variables. MI for two discrete random variables $X$ and $Y$,
+    having the joint probability $p(x,y)$ and marginal probabilities
+    $p(x)$ and $p(y)$ respectively, is defined as:
+    $$I(X;Y)=\sum_{y\in Y} \sum_{x\in X} p(x,y) log\left( \frac{p(x,y)}{p(x)p(y)} \right)$$
+
+Correlation Between Features 
+----------------------------
+
+Correlations between features are helpful in finding features that are
+coexpressed across samples. To calculate pairwise correlations of a
+selected feature with all the other features in the list:
+
+1.  In the , select a single row to calculate the correlation against.
+
+2.  CLICK the \"Statistical Analysis\" button in the menubar.
+    [\[selectCorrMethod\]]{#selectCorrMethod label="selectCorrMethod"}
+
+3.  Select a coexpression method (Pearson, Spearman, or MI). When
+    prompted, enter a name to save your results. This name will be saved
+    in the .
+
+4.  The $i^{th}$ row in the column represents the computed correlation
+    value of selected feature with the $i^{th}$ feature.
+
+The column containing the coexpression results is saved with the MOG
+project. Correlation columns can be deleted by selecting \"Remove
+Correlation\" in step
+[\[selectCorrMethod\]](#selectCorrMethod){reference-type="ref"
+reference="selectCorrMethod"}. The \"View correlation details\" option
+in step [\[selectCorrMethod\]](#selectCorrMethod){reference-type="ref"
+reference="selectCorrMethod"} shows the details (if available) about the
+computed correlation. For example, if a correlation is computed with a
+P-Value then the p-values could be seen with \"View correlation
+details\".
+
+To remove a MOG-computed correlation:
+
+1.  CLICK the "Statistical Analysis" button in the "Feature Metadata"
+    pane menubar. Select \"Remove Correlation\". This will display a
+    list of saved correlations. Select the ones which you want removed.
 ### P-value computation for correlations
 
 MOG applies a permutation test to compute the p-values for correlations.
+
 MOG uses multithreading to speed-up this intensive computation,
 processing each permuted dataset in parallel (Algorithm
 [\[alg1\]](#alg1){reference-type="ref" reference="alg1"}). MOG provides
@@ -98,12 +164,12 @@ columns (which contains the correlation of a feature with other features
 under different samples) and enter the correct group sizes. The
 interpretation of the results is up to the user.
 
-Correlation Between Samples {#sampleCorr}
+Correlation Between Samples
 ---------------------------
 
 Correlation between samples can reveal how similar various different
 samples are to one another other. This can be helpful in revealing
-similarity between samples from different biological groups and
+the similarity between samples from different biological groups and
 evaluating the importance of technical effects. It also can determine
 whether a set of \"replicates\" are similar or very diverse
 
@@ -115,4 +181,4 @@ To find the correlation between selected samples:
     method.
 
 3.  The results are displayed in a new window. The results could be
-    saved to file by going to File $->$ Export.
+    saved to file by going to File --> Export.
