@@ -1,0 +1,302 @@
+Visualizations
+==============
+
+All visualizations generated in MOG are interactive and the charts and
+graphs can be manipulated and customized in many ways.
+
+Line Charts
+-----------
+
+Line charts allow multiple features to be plotted together across all
+the samples on an X-Y plane. They visualize trends in data across the
+samples, and make it easy to compare one feature to another. (For
+example, what are the expression patterns of multiple members of a gene
+family. Which ones are up-regulated in particular samples. What are
+their relative levels of expression across the samples.)
+
+To create a line chart:
+
+1.  Select rows to plot from the . E.g., to get a set of desired genes
+    do a statistical analysis so genes highly correlated to your gene of
+    interest will be at the top of the chart, make a custom list, or
+    filter based on a characteristic of interest.
+
+    **Note**: Selecting too many rows will slow down the performance of
+    MOG for big datasets. E.g., don't try to plot hundreds or thousands
+    of genes at once.
+
+2.  CLICK Plot$->$Selected Rows$->$Line Chart from the menubar at the
+    top of the ,
+
+3.  
+
+A new window containing the line chart appears with:
+
+-   A *display area* containing the line chart plot.
+
+-   A *toolbar* to manipulate the line chart (top of window).
+
+-   A *status bar* that displays status of selected points in the chart
+    (bottom of window).
+
+### The Line Chart Display Area
+
+![Line Chart Display Area. ](figs/lcdispArea.png){#lcDispArea
+width="0.9\\linewidth" height="0.45\\linewidth"}
+
+The X-axis represents the samples and the Y-axis represents the value of
+each feature. Each line is a *series* of connected points that
+represents an individual feature and its changes in value across all
+samples. At the bottom is a legend showing the color of line that
+represent each feature.
+
+SELECT AN AREA holding left-CLICK to zoom the line chart to that area.
+
+HOVER a mouse over data points to reveal the metadata associated with
+that sample.
+
+CLICK the mouse on a data point to show the metadata for that sample in
+the (Figure [14](#lcDispArea){reference-type="ref"
+reference="lcDispArea"}).
+
+DOUBLE-CLICK the mouse on a line to open a window to change the color of
+that gene/feature.
+
+### Line Chart Toolbar {#lctoolbar}
+
+The line chart toolbar (Figure [15](#lcToolbar){reference-type="ref"
+reference="lcToolbar"}) lets a user customize, interact with, and export
+the chart.
+
+![Line Chart Toolbar. ](figs/lctbarpng.png){#lcToolbar
+width="1\\linewidth" height="0.04\\linewidth"}
+
+Toolbar components are:
+
+1.  Set properties: Opens a new dialog box to change chart background
+    color, fonts, and axis labels.
+
+2.  Export: Exports the chart as a *.png* file. **Note** The user can
+    enter dimensions of image to determine resolution (e.g. for
+    publication).
+
+3.  Print: Opens a dialog box to print chart.
+
+4.  +Zoom: Zooms in both axes.
+
+5.  -Zoom: Zooms out both axes.
+
+6.  Reset Zoom: Fits the entire chart in the display area.
+
+7.  Data points: Toggles visible data points.
+
+8.  Legend: Toggle visible legend.
+
+9.  Clears any markers in the chart. (See
+    [\[chartmarker\]](#chartmarker){reference-type="ref"
+    reference="chartmarker"}) [\[clearmarker\]]{#clearmarker
+    label="clearmarker"}
+
+10. Metadata: Displays the metadata from the pane, for selected sample.
+
+11. Sort/group. Pull-down menu contains many options for sorting and
+    grouping the chart. (See
+
+12. Interactively select and save chart data to .png file.
+
+13. Adjust slider to change lengths of x-axis labels.
+
+14. Change X-Axis labels: Lists metadata headers and replaces X-Axis
+    label with user-selected header. [\[changexaxis\]]{#changexaxis
+    label="changexaxis"}
+
+15. Color: Choose a new color scheme for all series.
+
+16. Line thickness: Adjust this spinner to alter line thickness.
+
+17. Annotation: Write a custom annotation on the chart.
+
+### Line Chart Status Bar
+
+![Line Chart Status Bar. ](figs/lcToolbar/lcStbar.png){#lcSbar
+width="1\\linewidth" height="0.03\\linewidth"}
+
+The line chart status bar (bottom of chart) displays information about
+the selected data point in the chart:
+
+1.  Series: Shows which feature is currently selected and its key
+    metadata.
+
+2.  External web apps: CLICK to search external websites using the name
+    of a selected series.
+
+3.  Column: Shows the sample name for the selected point.
+
+4.  Y-value: Shows the y value of the selected point.
+
+5.  Mark: CLICK to annotated a selected data point with X and Y axis
+    information.
+
+### Sort and Group Line Chart
+
+Lets the user explore the data by quickly reordering it and grouping it
+in different ways (see Figure [17](#grpbyMD){reference-type="ref"
+reference="grpbyMD"}):
+
+![Group line chart by metadata. ](figs/grpByMD.png){#grpbyMD
+width="0.4\\linewidth" height="0.6\\linewidth"}
+
+-   Default: Sorts the x-axis by the order of the samples in the .mog
+    file.
+
+-   Sample Name: Sorts the x-axis alphabetically by the unique
+    identifiers of the samples.
+
+-   X-axis labels: Sorts the x-axis by the current x-axis labels. X-axis
+    labels can be changed through the of the line chart toolbar.
+
+-   Expression level: Sorts the x-axis by the decreasing order of the
+    series selected from the pull-down menu.
+
+-   Group by Metadata: Groups the chart by categories in the metadata.
+    CLICK the Sort/group button in the to open the menu and choose
+    \"Group by Metadata\". Different categories may be combined to get
+    multiple groupings by selecting the \"More\...\" option (see Figure
+    [17](#grpbyMD){reference-type="ref" reference="grpbyMD"}).
+
+    **Note:** each time a grouping operation is performed, the groups in
+    the chart are displayed using markers. The markers remain in the
+    chart unless cleared by the user using the or another grouping is
+    chosen. [\[chartmarker\]]{#chartmarker label="chartmarker"}
+
+-   Group by Query: Groups the samples by selected metadata. CLICK to
+    open the search panel and create a metadata query for grouping.
+
+-   Custom: Groups samples according to user specifications. Custom
+    sorts can be saved for future analyses of the dataset.
+
+Line Chart with Averaged Replicates
+-----------------------------------
+
+A line chart with averaged replicates is a line chart in which the data
+of replicates is averaged the data before plotting. Section
+[5.1](#SecRepsCol){reference-type="ref" reference="SecRepsCol"}
+describes how to specify a **factor** for replicates in the sample
+metadata.
+
+To create a line chart with averaged replicates:
+
+1.  In the , select rows to plot. **Note**: Selecting too many rows may
+    slow down the performance of MOG.
+
+2.  In the menubar located at the top in the , CLICK Plot $->$Selected
+    Rows $->$Line Chart with Averaged Replicates. Choose \"default
+    grouping\" to average the samples under the default metadata header.
+    To choose a different grouping, CLICK \"Choose grouping\".
+
+3.  A line chart with means +- standard deviations of each value for
+    each feature is displayed.
+
+Scatter Plot
+------------
+
+A scatter plot visualizes data as the values for one feature in a each
+of a set of samples v.s. the value for another feature across the same
+samples. It can reveal relationships between the features. MOG can plot
+multiple features (pairwise) in a scatter plot.
+
+To create a scatter plot with selected features, perform the following
+steps:
+
+1.  In the , select rows to plot. **Note:** Selecting hundreds of rows
+    will slow down the performance of MOG.
+
+2.  In the menubar at the top of the , CLICK Plot $->$Selected Rows
+    $->$Scatter Plot.
+
+3.  A new frame containing the scatter plot is displayed. Each color in
+    the scatter plot compares the values for a different pair of
+    features. In this example, the features are genes. The red dots
+    compare the expression values of gene ATMG00640 (X-axis) and gene
+    ATMG00520 (Y-axis) in each sample. The blue dots compare the values
+    of gene ATMG00640 (X-axis) and gene ATMG00650 (Y-axis). The toolbar
+    of the scatter plot is similar to that of the thus a user can
+    interact with the data and metadata in multiple ways.
+
+Box Plot
+--------
+
+A box plot helps understand the distribution of the data. MOG can plot
+multiple box plots side-by-side, for direct comparisons.
+
+To create a box plots:
+
+1.  In the , select rows to plot the in the chart. **Note** Selecting
+    too many rows may slow down the performance of MOG.
+
+2.  In the menubar located at the top in the , CLICK Plot $->$Selected
+    Rows $->$Box Plot.
+
+3.  A box plot is displayed in a new frame. The toolbar of box plots is
+    similar to that of .
+
+Histogram
+---------
+
+The histograms visualize the distribution of values in a dataset for
+selected feature(s). MOG can plot histograms for multiple features
+side-by-side, which facilitates direct comparison.
+
+To create a histogram:
+
+1.  In the , select the rows to plot. **Note** Selecting too many rows
+    may slow down the performance of MOG.
+
+2.  In the menubar at the top in the , CLICK Plot $->$Selected Rows
+    $->$Histogram.
+
+3.  A histogram is displayed in a new window. In the histogram shown,
+    four genes were selected for plotting. Each color represents the
+    distribution of a particular gene. Bin size was 100 samples. The
+    green gene has a broader distribution and is more highly expressed.
+    Although four genes are plotted, the values for one gene (pink) are
+    obscured. CLICKing on that particular gene will bring its values to
+    the forefront.
+
+The toolbar of the histogram plot is similar to that of the . The number
+of bins the data points are grouped in can be changed by CLICKing the
+button at the bottom of the window.
+
+Volcano Plot
+------------
+
+The volcano plot is a scatterplot that visualizes the statistical
+significance (P-value) that two features are differentially expressed
+(on the Y-axis) versus the fold-change between the two features (on the
+X-axis) (see Figure [18](#volcanoplot){reference-type="ref"
+reference="volcanoplot"}). The user can select which sets of samples to
+compare (e.g., all *leaf* samples versus all *root* samples). Section
+describes how to calculate differential expression (DEA) in MOG .
+
+![An example volcano plot generated using MOG.
+](figs/LIHC_DEG_vplot.png){#volcanoplot width="0.6\\linewidth"
+height="0.4\\linewidth"}
+
+Correlation Histogram
+---------------------
+
+A correlation histogram visualizes the distribution of correlation
+values across a given set of samples(see ). MOG shows the number of
+correlations of a given correlation value for pairwise comparisons of
+user-selected features.
+
+To plot a correlation histogram:
+
+1.  In the menubar located at the top in the , CLICK Plot
+    $->$Correlation Histogram and choose the column containing
+    correlations to be plotted.
+
+2.  A correlation histogram plot is displayed in a new window. This
+    correlation histogram shows the distribution of pairwise Spearman
+    correlation values for a user-selected gene compared to all other
+    genes. Bin size is 10.
