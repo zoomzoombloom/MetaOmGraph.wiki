@@ -8,6 +8,9 @@
  [4. The Main MOG GUI] (https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-main-mog-gui-window-to-data-analysis)
 
 
+
+[8. Differential Expression Analysis] (
+
 # The BASICS
  [Interfaces](Interfaces)
 
