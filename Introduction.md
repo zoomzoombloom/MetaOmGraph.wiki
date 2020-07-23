@@ -10,7 +10,7 @@ Author:
  <div align="center"> Iowa State University</div>
 
 ---
-
+![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MOG_guide_cover.png)
 **MOG is straightforward to use.** **(Left)** Colleague Dr. Nemi Wurtele
 studying the coexpression cluster of the human MUT gene
 (methylmalonyl-CoA mutase (MUT) (EC 5.4.99.2) in RNA-Seq data from
@@ -25,7 +25,7 @@ of the CCC endosomal recycling complex.
 
 Introduction
 ============
-
+![An overview of MOG's modules. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MOG_flowchart.png)
 MetaOmGraph (**MOG**) is user-centered software written in Java to
 interactively explore and visualize large datasets. MOG can handle big
 datasets by an efficient handling of data files. This is achieved via a
@@ -42,8 +42,6 @@ capabilities. It also provides an interface to the R statistical
 platform, enabling use of the full range of R's statistical and
 visualization capabilities for smaller-data analysis.
 
-![An overview of MOG's modules. ](figs/MOG_flowchart.png){#fig1
-width="0.8\\linewidth" height="0.6\\linewidth"}
 
 How to use this guide
 ---------------------
@@ -55,9 +53,6 @@ specific topics can directly proceed to that section. We have several
 large projects for particular organisms (*A thaliana*, human, yeast,
 maize) for you to use. If you'd like to create your own MOG projects,
 check out the section.
-
-Contributors
-------------
 
 Citation
 --------
