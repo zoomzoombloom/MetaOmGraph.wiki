@@ -9,7 +9,7 @@
 
 
 
-[8. Differential Expression Analysis] (
+[8. Differential Expression Analysis] (https://github.com/zoomzoombloom/MetaOmGraph/wiki/Differential-Expression-Analysis#differential-expression-analysis)
 
 # The BASICS
  [Interfaces](Interfaces)
