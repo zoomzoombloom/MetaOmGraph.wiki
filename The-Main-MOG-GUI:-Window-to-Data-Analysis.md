@@ -1,8 +1,7 @@
 The Main MOG GUI: Window to Data Analysis
 ==========================================
 
-![MOG main window. ](figs/mainMOG2.png){#main width="0.9\\linewidth"
-height="0.7\\linewidth"}
+![MOG main window. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/mainMOG2.png)
 
 Click on an existing .**mog** project; MOG will import the data and
 metadata and create a new **.mog** project. The will be visible (Figure
@@ -12,21 +11,15 @@ this menu bar is at the top left, and not attached to the main window.)
 The is the place to access all the data. From it, you can perform
 analyses, and create visualizations. It contains three panes:
 
-Feature Metadata
-
-:   Displays each from the data file. The user can select or search the
+**Feature Metadata** :   Displays each from the data file. The user can select or search the
     features based on their metadata. (In Figure
     [3](#main){reference-type="ref" reference="main"}, the \"features\"
     are transcripts.)
 
-Sample Metadata Tree
-
-:   Displays the metadata describing each sample in a tree format. It
+**Sample Metadata Tree**:   Displays the metadata describing each sample in a tree format. It
     allows a user to search or filter samples based on sample metadata.
 
-Sample Metadata Table
-
-:   Displays the sample metadata in a table format. It allows a user to
+**Sample Metadata Table**:   Displays the sample metadata in a table format. It allows a user to
     search or filter the samples based on their metadata. It includes
     options to analyse or plot metadata. The user can export the
     metadata in a text format or XML format.
