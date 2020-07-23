@@ -16,7 +16,7 @@
 
 [8. Differential Expression Analysis](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Differential-Expression-Analysis#differential-expression-analysis)
 
-[ 9. Create Your Own Projects]()
+[ 9. Create Your Own Projects](https://github.com/zoomzoombloom/MetaOmGraph/wiki/_new#create-your-own-projects)
 
 [ 10. Interface to R]()
 
