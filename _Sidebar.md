@@ -18,7 +18,7 @@
 
 [ 9. Create Your Own Projects](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#create-your-own-projects)
 
-[ 10. Interface to R]()
+[ 10. Interface to R](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Interface-to-R#interface-to-r)
 
 [11. Change Project Properties and MOG Properties]() 
 
