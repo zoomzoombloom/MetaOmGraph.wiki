@@ -11,7 +11,7 @@ this menu bar is at the top left, and not attached to the main window.)
 The is the place to access all the data. From it, you can perform
 analyses, and create visualizations. It contains three panes:
 
-**Feature Metadata** :   Displays each from the data file. The user can select or search the
+**Feature Metadata** :   Displays each [ feature metadata columns](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#create-your-own-projects) from the data file. The user can select or search the
     features based on their metadata. (In Figure
     [3](#main){reference-type="ref" reference="main"}, the \"features\"
     are transcripts.)
@@ -20,8 +20,7 @@ analyses, and create visualizations. It contains three panes:
     allows a user to search or filter samples based on sample metadata.
 
 **Sample Metadata Table**:   Displays the sample metadata in a table format. It allows a user to
-    search or filter the samples based on their metadata. It includes
-    options to analyse or plot metadata. The user can export the
+    search or filter the samples based on their metadata. It includes options to analyze or plot metadata. The user can export the
     metadata in a text format or XML format.
 
 ### The layout of the \"Feature Metadata\" Table
