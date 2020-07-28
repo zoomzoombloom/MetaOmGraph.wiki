@@ -34,8 +34,8 @@ example), and make feature lists (leaf DWN and leaf UP in this example).
 unique feature IDs. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/FMD2.png)
 
 **Menubar**:   The menubar directly above the \"Feature Metadata\" table provides options to screen features, analyze the data, visualize the data,
-    save and search. 
-Options are:
+    save and search. Options are:
+
  ![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/chart_line.png) 1. Plot: Reveals options to visualize the feature data across the
         samples.
 
@@ -69,12 +69,7 @@ Filter: Type into the *textfield* to filter the Feature Metadata
 
 ### The pane
 
-![Sample Metadata Tree pane. ](figs/SampMDTree2.png){#MDT
-width="0.9\\linewidth" height="0.8\\linewidth"}
-
-Menubar
-
-:   The upper bar is a menubar containing the options:
+**Menubar** :   The upper bar is a menubar containing the options:
 
     1.  File: Exports the sample metadata as an XML file
 
@@ -85,6 +80,8 @@ Menubar
     3.  Edit: Shows the search dialog. This allows the user to filter
         metadata based on queries. The filtered metadata could be
         reversed. See for details.
+
+![Sample Metadata Tree pane. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/SampMDTree2.png)
 
 Tree panel
 
