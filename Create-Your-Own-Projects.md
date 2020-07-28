@@ -5,7 +5,7 @@ How to create, save, and open new MOG projects. This section describes
 the required format for MOG input data, and details the MOG GUI to
 create projects and interact with the project data.
 
-Input format {#dataformat}
+Input format
 ------------
 
 ![MOG input data format. ](figs/MOG_dataformat.png){#fig3
