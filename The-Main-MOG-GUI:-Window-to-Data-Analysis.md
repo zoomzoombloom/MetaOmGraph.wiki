@@ -4,8 +4,7 @@ The Main MOG GUI: Window to Data Analysis
 ![MOG main window. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/mainMOG2.png)
 
 Click on an existing .**mog** project; MOG will import the data and
-metadata and create a new **.mog** project. The will be visible (Figure
-[3](#main){reference-type="ref" reference="main"}) that displays the
+metadata and create a new **.mog** project. The will be visible [Main MetaOmGraph" window](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI%3A-Window-to-Data-Analysis/_edit#the-layout-of-the-feature-metadata-table) that displays the
 data and feature metadata. Above the main window is a menu bar. (In MAC,
 this menu bar is at the top left, and not attached to the main window.)
 The is the place to access all the data. From it, you can perform
@@ -58,7 +57,7 @@ Filter: Type into the *textfield* to filter the Feature Metadata
 ![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/list-add.png) 1. Opens the \"Create New List\" dialog, through which a new list
         can be created (see ).
 
- ![]() 2.Opens a user-selected list within the \"Create New List\" dialog
+ ![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/accessories-text-editor.png) 2.Opens a user-selected list within the \"Create New List\" dialog
         and enables the user to edit the list.
 
  ![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/textfield_rename.png) 3. Allows a user to rename a selected list (ends up far more useful
@@ -195,7 +194,7 @@ following:
     If the files have been moved, MOG will ask the user to locate the
     files.
 
--   Make sure that the **data** and **metadata** files have not changed
+-   Make sure that the **data** and **metadata** files have not changed 
     since the saving of the project. For example, changing the columns
     in the either of these files can cause parsing errors, and require
     making a new project.
