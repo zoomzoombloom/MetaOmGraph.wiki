@@ -34,14 +34,14 @@ example), and make feature lists (leaf DWN and leaf UP in this example).
 unique feature IDs. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/FMD2.png)
 
 **Menubar**:   The menubar directly above the \"Feature Metadata\" table provides options to screen features, analyze the data, visualize the data,
-    save and search. Options are:
+    save and search. 
+Options are:
  ![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/chart_line.png) 1. Plot: Reveals options to visualize the feature data across the
         samples.
 
  ![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/accessories-calculator.png) 2. Statistical analysis: Reveals options to determine coexpression or cluster the features based on their numerical values across the samples.
 
-![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/excel16.png) 3. Export: Exports the metadata displayed in the feature metadata
-        table to a .txt file. *Note* if a sublist has been selected (see
+![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/excel16.png) 3. Export: Exports the metadata displayed in the feature metadata table to a .txt file. *Note* if a sublist has been selected (see
         List Panel), then only the metadata of the features in that
         sub-list will be exported.
 
@@ -55,7 +55,7 @@ Filter: Type into the *textfield* to filter the Feature Metadata
         merged, named and saved.
 
 ![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/list-add.png) 1. Opens the \"Create New List\" dialog, through which a new list
-        can be created (see ).
+        can be created (see [feature List](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#feature-lists)).
 
  ![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/accessories-text-editor.png) 2.Opens a user-selected list within the \"Create New List\" dialog
         and enables the user to edit the list.
@@ -65,7 +65,7 @@ Filter: Type into the *textfield* to filter the Feature Metadata
 
  ![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/list-remove.png) 4. Deletes the list that the user has selected.
 
-*The lists can be manipulated in more complex ways (see feature List )*.
+*The lists can be manipulated in more complex ways (see [feature List](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#feature-lists) )*.
 
 ### The pane
 
