@@ -67,48 +67,41 @@ Filter: Type into the *textfield* to filter the Feature Metadata
 
 *The lists can be manipulated in more complex ways (see [feature List](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#feature-lists) )*.
 
-### The pane
+### The "Sample MetaData Tree" pane
 
 **Menubar** :   The upper bar is a menubar containing the options:
 
-    1.  File: Exports the sample metadata as an XML file
+1. File: Exports the sample metadata as an XML file
 
-    2.  Search: Opens a search dialog, from which the user can search
+2. Search: Opens a search dialog, from which the user can search
         the metadata using multiple queries. The matching results are
         highlighted.
 
-    3.  Edit: Shows the search dialog. This allows the user to filter
+3. Edit: Shows the search dialog. This allows the user to filter
         metadata based on queries. The filtered metadata could be
-        reversed. See for details.
+        reversed. See( [section 5.3](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#renaming-list)) for details.
 
 ![Sample Metadata Tree pane. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/SampMDTree2.png)
 
-Tree panel
-
-:   The left panel is a hierarchical representation of the sample
+**Tree panel**:   The left panel is a hierarchical representation of the sample
     metadata. Any node selected in the tree updates the content in the
     table at the right.
 
-Table panel
-
-:   When a node is selected in the left panel, the table shows the
+**Table panel**:   When a node is selected in the left panel, the table shows the
     metadata for the selected node and all its child nodes.
 
-### The 
+### The Sample MetaData Table
 
-![Sample Metadata Table pane. ](figs/SampMDTab.png){#MDTb
-width="0.9\\linewidth" height="0.45\\linewidth"}
+![Sample Metadata Table pane. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/SampMDTab.png)
 
-Menubar
-
-:   The menubar contains the options:
+Menubar :   The menubar contains the options:
 
     1.  File: Export options for the metadata tables as .tsv file.
 
-    2.  Analyze: Analyze the data (sample-wise) in the .mog project. See
+    2.  Analyze: Analyze the data (sample-wise) in the .mog project. See [Sample Correlations] (https://github.com/zoomzoombloom/MetaOmGraph/wiki/Coexpression-Analysis#correlation-between-samples)
         .
 
-    3.  View: Plot the data (rows v columns). See .
+    3.  View: Plot the data (rows v columns). See [Visualizations] (https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#visualizations) 
 
     4.  Search: Opens the search dialog. The user can search the
         metadata using multiple queries; MOG highlights the matched
