@@ -92,26 +92,25 @@ Filter: Type into the *textfield* to filter the Feature Metadata
 
 ### The Sample MetaData Table
 
-![Sample Metadata Table pane. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/SampMDTab.png)
+![Sample Metadata Table pane.](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/SampMDTab.png)
 
-Menubar :   The menubar contains the options:
+**Menubar**:   The menubar contains the options:
 
-    1.  File: Export options for the metadata tables as .tsv file.
+  1.File: Export options for the metadata tables as .tsv file.
 
-    2.  Analyze: Analyze the data (sample-wise) in the .mog project. See [Sample Correlations] (https://github.com/zoomzoombloom/MetaOmGraph/wiki/Coexpression-Analysis#correlation-between-samples)
+  2. Analyze: Analyze the data (sample-wise) in the .mog project. See [Sample Correlations](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Coexpression-Analysis#correlation-between-samples)
         .
+  3. View: Plot the data (rows v columns). See [Visualizations](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#visualizations) 
 
-    3.  View: Plot the data (rows v columns). See [Visualizations] (https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#visualizations) 
-
-    4.  Search: Opens the search dialog. The user can search the
+  4. Search: Opens the search dialog. The user can search the
         metadata using multiple queries; MOG highlights the matched
-        results. See .
+        results. See [metadata search](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#search-or-filter-sample-metadata).
 
-    5.  Edit: Contains options for filtering and removing metadata. This
+  5. Edit: Contains options for filtering and removing metadata. This
         allows the user to filter metadata based on text queries. (The
-        metadata filter can be reversed). See for details.
+        metadata filter can be reversed). See for [metadata search](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#search-or-filter-sample-metadata) details.
 
-    6.  Help: Opens the help page.
+  6. Help: Opens the help page.
 
 Table panel
 
