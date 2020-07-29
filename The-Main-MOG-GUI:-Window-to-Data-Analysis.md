@@ -10,7 +10,7 @@ this menu bar is at the top left, and not attached to the main window.)
 The is the place to access all the data. From it, you can perform
 analyses, and create visualizations. It contains three panes:
 
-**Feature Metadata** :   Displays each [ feature metadata columns](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#create-your-own-projects) from the data file. The user can select or search the features based on their metadata.
+**Feature Metadata** :   Displays each [feature metadata columns](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#create-your-own-projects) from the data file. The user can select or search the features based on their metadata.
 
 **Sample Metadata Tree**:  Displays the metadata describing each sample in a tree format. It
     allows a user to search or filter samples based on sample metadata.
@@ -26,12 +26,12 @@ The
 The in the lets a user search or select features (genes in this
 example), and make feature lists (leaf DWN and leaf UP in this example).
 
-**Feature Metadata Table** :   Displays the (required) and (optional). Users can use select or
+**Feature Metadata Table** :  Displays the [unique ID for each feature ](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#input-format)(required) and [meta data about each feature](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#input-format) (optional). Users can use select or
     search features of interest in the table based on its metadata;
     these features can be analyzed or visualized.
 
 ![Feature Metadata pane. The first column, ProbeName, contains the
-unique feature IDs. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/FMD2.png)
+unique feature IDs.](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/FMD2.png)
 
 **Menubar**:   The menubar directly above the \"Feature Metadata\" table provides options to screen features, analyze the data, visualize the data,
     save and search. Options are:
