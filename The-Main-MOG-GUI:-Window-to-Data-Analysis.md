@@ -26,7 +26,7 @@ The
 The in the lets a user search or select features (genes in this
 example), and make feature lists (leaf DWN and leaf UP in this example).
 
-**Feature Metadata Table** :  Displays the [unique ID for each feature ](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#input-format)(required) and [meta data about each feature](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#input-format) (optional). Users can use select or
+**Feature Metadata Table** :  Displays the [unique ID for each feature ](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#input-format)(required) and [metadata about each feature](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#input-format) (optional). Users can use select or
     search features of interest in the table based on its metadata;
     these features can be analyzed or visualized.
 
