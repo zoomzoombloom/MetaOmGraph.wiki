@@ -20,7 +20,7 @@
 
 [ 10. Interface to R](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Interface-to-R#interface-to-r)
 
-[11. Change Project Properties and MOG Properties]() 
+[11. Change Project Properties and MOG Properties](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Change-Project-Properties-and-MOG-Properties) 
 
 # The BASICS
  [Interfaces](Interfaces)
