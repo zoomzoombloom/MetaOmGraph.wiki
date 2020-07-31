@@ -22,8 +22,7 @@ analyses, and create visualizations. It contains three panes:
 ### The layout of the \"Feature Metadata\" Table
 
 
-The 
-The in the lets a user search or select features (genes in this
+The "feature Metadata" pane in the "Main MetaOmGraph" window lets a user search or select features (genes in this
 example), and make feature lists (leaf DWN and leaf UP in this example).
 
 **Feature Metadata Table** :  Displays the [unique ID for each feature ](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#input-format)(required) and [metadata about each feature](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#input-format) (optional). Users can use select or
@@ -32,6 +31,8 @@ example), and make feature lists (leaf DWN and leaf UP in this example).
 
 ![Feature Metadata pane. The first column, ProbeName, contains the
 unique feature IDs.](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/FMD2.png)
+
+*Figure 4: Feature Metadata pane. The ﬁrst column, ProbeName, contains the unique feature IDs*
 
 **Menubar**:   The menubar directly above the \"Feature Metadata\" table provides options to screen features, analyze the data, visualize the data,
     save and search. Options are:
@@ -82,6 +83,7 @@ Filter: Type into the *textfield* to filter the Feature Metadata
         reversed. See( [section 5.3](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#renaming-list)) for details.
 
 ![Sample Metadata Tree pane. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/SampMDTree2.png)
+*Figure 5: Sample Metadata Tree pane*
 
 **Tree panel**:   The left panel is a hierarchical representation of the sample
     metadata. Any node selected in the tree updates the content in the
@@ -93,6 +95,8 @@ Filter: Type into the *textfield* to filter the Feature Metadata
 ### The Sample MetaData Table
 
 ![Sample Metadata Table pane.](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/SampMDTab.png)
+*Figure 6: Sample Metadata Table pane.*
+
 
 **Menubar**:   The menubar contains the options:
 
@@ -112,9 +116,7 @@ Filter: Type into the *textfield* to filter the Feature Metadata
 
   6. Help: Opens the help page.
 
-Table panel
-
-:   The sample metadata is displayed in a table in the . This table
+**Table panel**:   The sample metadata is displayed in a table in the "sample Metadata Table" image. This table
     shows the metadata for the samples currently included in the
     project. Individual rows from this table could be selected using the
     mouse. The table columns could be sorted by clicking the header of
@@ -129,6 +131,8 @@ Saving a project saves all the lists and analysis done with the project.
 MOG projects are saved with a *.mog* extension.
 
 To save a project:
+
+![Save Project](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/saveProj.png)
 
 1.  CLICK \"File\" in the \"parent window\"
 
@@ -145,33 +149,36 @@ files exactly as created.
 Open an existing project
 ------------------------
 
-When starting MOG, any existing project can be opened from the (Figure
-[7](#welcomeRecent){reference-type="ref" reference="welcomeRecent"}).
+When starting MOG, any existing project can be opened from the "Welcome Dialog" shown down bellow &#8595; .
 The right section in the shows a list of recently opened projects. Any
 project can be clicked and opened. If the project you want is not
 listed, CLICK on the \"Open another project\" option in the , browse for
 the project, and open it.
 
 ![MOG welcome dialog with a list of recent
-projects.](figs/1welcome.png){#welcomeRecent width="0.6\\linewidth"
-height="0.3\\linewidth"}
+projects.](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/1welcome.png)
+
+*MOG welcome dialog with a list of recent projects.*
 
 When *already* using MOG, to close the current project and open another
 existing project:
 
 1.  CLICK \"File\" in the \"parent window\" (see Figure
-    [8](#openFromMog){reference-type="ref" reference="openFromMog"}).
+    [8]).
 
 2.  CLICK \"Open Project\". A file-chooser dialog will appear. Locate
     the required *.mog* and CLICK \"Open\". *OR*
 
 3.  For recently-used projects, CLICK \"Recent Project\" (see Figure
-    [8](#openFromMog){reference-type="ref" reference="openFromMog"}). A
+    [8]). A
     file-list will appear. Select the *.mog* project you want.
 
-![Click on Open Project or Recent Project to open a new
-project.](figs/openprojInMOG.png){#openFromMog width="0.4\\linewidth"
-height="0.3\\linewidth"}
+
+[8]: (https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/openprojInMOG.png)  "Figure 8: Click on Open Project or Recent Project to open a new project."
+
+![ Figure 8: Click on Open Project or Recent Project to open a new project.](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/openprojInMOG.png)
+
+*Figure 8: Click on Open Project or Recent Project to open a new project*
 
 ### Troubleshooting opening projects
 
