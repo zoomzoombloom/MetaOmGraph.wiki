@@ -21,8 +21,7 @@ factor (or column), from the sample metadata, by the user. This column
 is then used in plotting average values (by averaging over the
 replicates) or for defining blocks for the permutation test. By default,
 the replicate column is chosen to be the one which is at the topmost
-level in the hierarchical structure defined by the user (see ). A
-replicate column could be changed via the .
+level in the hierarchical structure defined by the user (see section [Metadata Table To Tree](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#the-import-metadata-window)). A replicate column could be changed via the [properties panel]( .
 
 Transform Data
 --------------
