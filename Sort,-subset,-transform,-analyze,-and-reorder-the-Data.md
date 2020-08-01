@@ -21,18 +21,18 @@ factor (or column), from the sample metadata, by the user. This column
 is then used in plotting average values (by averaging over the
 replicates) or for defining blocks for the permutation test. By default,
 the replicate column is chosen to be the one which is at the topmost
-level in the hierarchical structure defined by the user (see section [Metadata Table To Tree](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#the-import-metadata-window)). A replicate column could be changed via the [properties panel]( .
+level in the hierarchical structure defined by the user (see section [Metadata Table To Tree](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#the-import-metadata-window)). A replicate column could be changed via the [properties panel](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Change-Project-Properties-and-MOG-Properties#project-properties) .
 
 Transform Data
 --------------
 
 MOG has options to apply commonly-used transformations to the data.
 Apply a data transformation by:
-
-1.  From the \"Parent Window Menubar\", CLICK \"Edit $->$ Transform
+![Data TransformMenu](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/DataTransformMenu.png)
+1.  From the "Parent Window Menubar", CLICK "Edit --> Transform
     Data\"
 
-2.  Choose a data transform (e.g., log2). After the transformation is
+2.  Choose a data transform (e.g.  log2). After the transformation is
     applied, all subsequent analysis/visualizations will use the
     transformed data.
 
@@ -45,8 +45,8 @@ example, from a RNA-Seq dataset of human disease, the user can make a
 list of all the genes up-regulated in breast cancer.
 
 ### Create a New List
-
-1.  From the , select the rows to be included in the list.
+![row selection](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/rowSelection.png)
+1.  From the ["Feature MetaData Table"]() select the rows to be included in the list.
 
     (This is just one way to make a list. Lists can also be created from
     imported texts files, or after statistical analyses (e.g., see ).)
