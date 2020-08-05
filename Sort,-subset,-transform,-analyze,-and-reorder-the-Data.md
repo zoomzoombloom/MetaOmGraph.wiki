@@ -46,13 +46,15 @@ list of all the genes up-regulated in breast cancer.
 
 ### Create a New List
 ![row selection](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/rowSelection.png)
-1.  From the ["Feature MetaData Table"]() select the rows to be included in the list.
+1.  From the ["Feature MetaData Table"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-layout-of-the-feature-metadata-table) select the rows to be included in the list.
 
     (This is just one way to make a list. Lists can also be created from
-    imported texts files, or after statistical analyses (e.g., see ).)
+    imported texts files, or after statistical analyses )
 
-2.  In the List Panel ( to left of the ), CLICK the **+** icon (\"Create
-    New List\").
+
+2.In the List Panel ( to left of the ["Feature MetaData Table"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-layout-of-the-feature-metadata-table)), CLICK the **+** icon (\"Create New List\").
+
+![create list](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/createList.png)
 
 3.  A \"Create New List\" panel will be displayed. The table on the
     right (\"In List\") displays the features of the new list; the table
@@ -62,11 +64,15 @@ list of all the genes up-regulated in breast cancer.
     table.
 
     Once you're done, CLICK \"Create\".
-    [\[CreatelistPanel\]]{#CreatelistPanel label="CreatelistPanel"}
+
+![create_list panel](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/CreateNewListPanel.png)
 
 4.  Enter a name and CLICK \"OK\" to save the list.
 
+![enter new list](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/enterListName.png)
+
 5.  The new list will be added to the List Panel.
+![newly created list panel](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/listcreateRES.png)
 
 ### Edit a List
 
