@@ -72,26 +72,33 @@ list of all the genes up-regulated in breast cancer.
 ![enter new list](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/enterListName.png)
 
 5.  The new list will be added to the List Panel.
+
 ![newly created list panel](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/listcreateRES.png)
 
 ### Edit a List
 
-1.  In the List Panel ( to left of the ), select the list to be edited.
+1.  In the List Panel ( to left of the ["Feature MetaData Table"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-layout-of-the-feature-metadata-table) ), select the list to be edited.
+
+![newly created list panel](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/listcreateRES.png)
+
 
 2.  CLICK the \"Edit List\" Button.
 
+![edit_list](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/editList.png)
+
 3.  A \"Create New List\" panel will be displayed. Using this panel, the
-    list can be edited as describe in Step
-    [\[CreatelistPanel\]](#CreatelistPanel){reference-type="ref"
-    reference="CreatelistPanel"} of creating a new list. After editing
-    the list CLICK OK to save the changes.
+    list can be edited as describe in Step of creating a new list. After editing the list CLICK OK to save the changes.
 
 ### Delete a List
 
-1.  In the list panel (left of ), select the list to be deleted.
+1.  In the list panel (left of ["Feature MetaData Table"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-layout-of-the-feature-metadata-table) ), select the list to be deleted.
+
+![newly created list panel](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/listcreateRES.png)
 
 2.  CLICK the **-** icon (\"Delete List\") and CLICK \"OK\" when asked
     for confirmation.
+
+![delete list](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/deleteList.png)
 
 ### Renaming List
 
