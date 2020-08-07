@@ -31,14 +31,20 @@ Correlations between features are helpful in finding features that are
 coexpressed across samples. To calculate pairwise correlations of a
 selected feature with all the other features in the list:
 
+![rowSelectionSingle](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/rowSelectionSingle.png)
+
 1.  In the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), select a single row to calculate the correlation against.
 
-2.  CLICK the \"Statistical Analysis\" button in the menubar.
+![selectcorr](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectCorr.png)
+
+2.  CLICK the "Statistical Analysis" button in the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) menubar.
+
+![savecorr](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/saveCorr.png)
 
 
 3.  Select a coexpression method (Pearson, Spearman, or MI). When
     prompted, enter a name to save your results. This name will be saved
-    in the .
+    in the ["Feature Metadata" table]().
 
 4.  The $i^{th}$ row in the column represents the computed correlation
     value of selected feature with the $i^{th}$ feature.
