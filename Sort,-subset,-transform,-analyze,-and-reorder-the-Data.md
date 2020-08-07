@@ -133,7 +133,7 @@ create complex search queries by combining simple queries.
 To search metadata:
 
 
-1.  From the["Sample Metadata Table pane"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-table) or ["Sample Metadata Tree"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) pane select \"Search\" from the menubar.
+1.  From the ["Sample Metadata Table pane"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-table) or ["Sample Metadata Tree"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) pane select \"Search\" from the menubar.
 
 ![Metadata_Search](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/metadataSearch.png)
 
@@ -230,18 +230,18 @@ The "Advance Sample Filter Window" allows a user to flexibly manage the samples 
 
 -   The **left panel** contains table and a button panel for the
     currently **included samples** in the project. The buttons "Search
-    Included" will open up a M to search in the currently included
+    Included" will open up a ["Metadata Search" panel](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#metadata-search-panel) to search in the currently included
     samples only. The samples could be searched, selected and moved to
     the excluded table using the "Move selected button" at the top.
 
 -   The **right panel** contains table and a button panel for the
-    currently **excluded samples** in the project. The buttons \"Search
-    Excluded\" will open up a to search in the currently excluded
+    currently **excluded samples** in the project. The buttons "Search
+    Excluded" will open up a ["Metadata Search" panel](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#metadata-search-panel) to search in the currently excluded
     samples only. The samples could be searched, selected and moved to
-    the excluded table using the \"Move selected button\" at the top.
+    the excluded table using the "Move selected button" at the top.
 
 -   Once all user-determined samples are moved to the included or
-    excluded sides of the tables, press the \"Filter\" button at the top
+    excluded sides of the tables, press the "Filter" button at the top
     button panel to set the included samples.
 
 ### Filter Sample Metadata Columns
@@ -251,16 +251,18 @@ analysis but does pare down the number of metadata columns in the .mog
 project.
 
 ![Metadata Column Filter Window.
-](figs/FilterMetadataColumn.png){#FilterMDWindow width="0.7\\linewidth"
-height="0.4\\linewidth"}
+](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/FilterMetadataColumn.png)
 
-1.  In select \"Edit $->$ $->$ By Column\" from the menubar. There are
+*Figure 11: Metadata Column Filter Window*
+
+![selectlinechartavg](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectlinechartavg.png)
+
+1.  In ["Sample Metadata Table pane"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-table) select "Edit --> By Column" from the menubar. There are
     two options:
 
-    1.  **Select columns** will open a \"Metadata Column Filter\" window
-        (Figure [11](#FilterMDWindow){reference-type="ref"
-        reference="FilterMDWindow"}). In this window select the columns
-        to remove and press \"Done\".
+    1.  **Select columns** will open a "Metadata Column Filter" window
+        (Figure 11). In this window select the columns
+        to remove and press "Done".
 
         OR
 
