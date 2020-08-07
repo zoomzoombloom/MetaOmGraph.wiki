@@ -104,10 +104,14 @@ list of all the genes up-regulated in breast cancer.
 
 To rename an existing list perform the following steps:
 
+
+![list panel](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/listcreateRES.png)
 1.  In the list panel located in the left of , select the list to be
     renamed (mylist in this example).
 
 2.  CLICK the \"Rename List\" icon and enter a new name.
+
+![Rename List](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/renameList.png)
 
 Search or Filter Sample Metadata 
 --------------------------------
@@ -123,26 +127,32 @@ them back in.
 
 MOG allows a user to search the sample metadata using queries
 constructed via the \"Metadata Search\"
-panel[5.4.2](#MDsearchPanel){reference-type="ref"
-reference="MDsearchPanel"}. This panel allows a user to interactively
+panel[5.4.2](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort%2C-subset%2C-transform%2C-analyze%2C-and-reorder-the-Data/_edit#metadata-search-panel) . This panel allows a user to interactively
 create complex search queries by combining simple queries.
 
 To search metadata:
 
-1.  From the or pane select \"Search\" from the menubar.
+
+1.  From the["Sample Metadata Table pane"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-table) or ["Sample Metadata Tree"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) pane select \"Search\" from the menubar.
+
+![Metadata_Search](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/metadataSearch.png)
+
+
 
 2.  A will be displayed. Create the search query in the \"Metadata
     Search\" panel (see Section
-    [5.4.2](#MDsearchPanel){reference-type="ref"
-    reference="MDsearchPanel"}). and press OK.
+    [5.4.2](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort%2C-subset%2C-transform%2C-analyze%2C-and-reorder-the-Data/_edit#metadata-search-panel)). and press OK.
+
+![metadataSearchPanel](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MetadataSearchPanel.png)
 
 3.  The search results will be highlighted in the Sample Metadata Table
     or the Sample Metadata Tree.
 
-### Metadata Search Panel {#MDsearchPanel}
+![metadataSearchRes](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MetadataSearchRes.png)
 
-![Metadata Search Panel. ](figs/MetadataSearchPanel.png){#MDSP
-width="0.9\\linewidth" height="0.4\\linewidth"}
+### Metadata Search Panel
+
+![metadataSearchPanel](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MetadataSearchPanel.png)
 
 The \"Metadata Search\" panel allows a user to enter search queries to
 search the metadata. It is divided into a query component (left) and a
