@@ -126,7 +126,7 @@ them back in.
 ### Search Sample Metadata
 
 MOG allows a user to search the sample metadata using queries
-constructed via the \"Metadata Search\"
+constructed via the "Metadata Search"
 panel[5.4.2](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort%2C-subset%2C-transform%2C-analyze%2C-and-reorder-the-Data/_edit#metadata-search-panel) . This panel allows a user to interactively
 create complex search queries by combining simple queries.
 
@@ -154,17 +154,23 @@ To search metadata:
 
 ![metadataSearchPanel](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MetadataSearchPanel.png)
 
+*Figure 9: Metadata Search Panel.*
+
 The \"Metadata Search\" panel allows a user to enter search queries to
 search the metadata. It is divided into a query component (left) and a
 query construction component (right).
 
--   "Query" panel\
+-   "Query" panel
 
-    The \"Query\" panel shows the saved queries. A query can be saved or
+![metadataSearchQryPanel](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MetadatasearchQryPanel.png)
+
+    The "Query" panel shows the saved queries. A query can be saved or
     removed by CLICKing the icons at the top. DOUBLE CLICKing an
     existing query loads that query to the "Query Construction" panel.
 
--   "Query Construction" panel\
+-   "Query Construction" panel
+
+![MetadatasearchMainPanel](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MetadatasearchMainPanel.png)
 
     The "Query Construction" panel is where the query is constructed.
     Each row represents a single query. Multiple queries could be
@@ -186,7 +192,9 @@ included samples.
 
 To filter samples:
 
-1.  In select \"Edit$->$ Filter $->$ By Row\" from the Menubar. There
+![FilterSampleMenu](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/FilterSampleMenu.png)
+
+1.  In ["Sample Metadata Table pane"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-table) select "Edit$->$ Filter $->$ By Row" from the Menubar. There
     are four filter options:
 
     1.  **Filter Selected Rows**: Filters selected rows (samples) in the
@@ -199,11 +207,65 @@ To filter samples:
 
     3.  **Advance Filter**: This option will open the (described
         below)from which users can interactively filter samples.
-        **Note** the same can be accessed from the \"Parent window's
-        menubar\" by CLICKing \"Edit $->$ Manage Samples\".
+        **Note** the same can be accessed from the "Parent window's
+        menubar" by CLICKing "Edit $->$ Manage Samples".
 
     4.  **Reset**: This will reset the filter applied on the metadata
         and re-include all samples in the project.
 
 2.  Once a filter is applied to sample metadata the sample metadata
     table and sample metadata tree will reflect those changes.
+
+### Advance Sample Filter Window
+
+The "Advance Sample Filter Window" allows a user to flexibly manage the samples in the project
+
+![Advance Sample Filter Window.
+](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/AdvanceFilterWindow.png)
+
+*Figure 10: Advance Sample Filter Window.*
+
+-   This window contains a top button panel and two panels to display
+    two tables.
+
+-   The **left panel** contains table and a button panel for the
+    currently **included samples** in the project. The buttons "Search
+    Included" will open up a M to search in the currently included
+    samples only. The samples could be searched, selected and moved to
+    the excluded table using the "Move selected button" at the top.
+
+-   The **right panel** contains table and a button panel for the
+    currently **excluded samples** in the project. The buttons \"Search
+    Excluded\" will open up a to search in the currently excluded
+    samples only. The samples could be searched, selected and moved to
+    the excluded table using the \"Move selected button\" at the top.
+
+-   Once all user-determined samples are moved to the included or
+    excluded sides of the tables, press the \"Filter\" button at the top
+    button panel to set the included samples.
+
+### Filter Sample Metadata Columns
+
+Entire Metadata Columns can be filtered out. This doesn't alter the
+analysis but does pare down the number of metadata columns in the .mog
+project.
+
+![Metadata Column Filter Window.
+](figs/FilterMetadataColumn.png){#FilterMDWindow width="0.7\\linewidth"
+height="0.4\\linewidth"}
+
+1.  In select \"Edit $->$ $->$ By Column\" from the menubar. There are
+    two options:
+
+    1.  **Select columns** will open a \"Metadata Column Filter\" window
+        (Figure [11](#FilterMDWindow){reference-type="ref"
+        reference="FilterMDWindow"}). In this window select the columns
+        to remove and press \"Done\".
+
+        OR
+
+    2.  Press **Reset** to remove any the filter applied on the
+        metadata, and include all metadata columns in the project.
+
+2.  Once columns are filtered, the Sample Metadata Table will reflect
+    those changes.
