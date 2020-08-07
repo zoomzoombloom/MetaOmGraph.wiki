@@ -3,32 +3,26 @@ Coexpression Analysis
 Multiple methods are implemented in MOG to find correlations and
 associations among features or samples.
 
-All methods statistical methods are accessed by CLICKing
+All methods statistical methods are accessed by CLICKing on  ![calculator](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/accessories-calculator.png)
 
-Statistical analysis button in the menubar of the ***(a reference to "Feature metadata" pane.)***
+Statistical analysis button in the menubar of the (["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane))
 
-The \"Analyze\" button in the menubar of the displays the options
+The "Analyze" button in the menubar of the ["Sample Metadata Table pane"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-table) displays the options
 available to calculate statistical associations between and among
 samples.
 
 *Coexpression methods implemented in MOG:*
 
-Pearson Correlation
+**Pearson Correlation** :   detects the linear dependency between two variables X and Y.
 
-:   detects the linear dependency between two variables $X$ and $Y$.
+**Spearman Correlation**:   coefficient measures monotonic relationships between two variables
+    X and Y.
 
-Spearman Correlation
-
-:   coefficient measures monotonic relationships between two variables
-    $X$ and $Y$.
-
-Mutual Information
-
-:   \(MI\) quantifies the amount of information shared between two
+**Mutual Information**:   \(MI\) quantifies the amount of information shared between two
     random variables. MI for two discrete random variables $X$ and $Y$,
-    having the joint probability $p(x,y)$ and marginal probabilities
-    $p(x)$ and $p(y)$ respectively, is defined as:
-    $$I(X;Y)=\sum_{y\in Y} \sum_{x\in X} p(x,y) log\left( \frac{p(x,y)}{p(x)p(y)} \right)$$
+    having the joint probability p(x,y) and marginal probabilities
+    p(x) and p(y) respectively, is defined as:
+    I(X;Y)=\sum_{y\in Y} \sum_{x\in X} p(x,y) log\left( \frac{p(x,y)}{p(x)p(y)} \right) *** Equation not showing***
 
 Correlation Between Features 
 ----------------------------
@@ -37,10 +31,10 @@ Correlations between features are helpful in finding features that are
 coexpressed across samples. To calculate pairwise correlations of a
 selected feature with all the other features in the list:
 
-1.  In the , select a single row to calculate the correlation against.
+1.  In the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), select a single row to calculate the correlation against.
 
 2.  CLICK the \"Statistical Analysis\" button in the menubar.
-    [\[selectCorrMethod\]]{#selectCorrMethod label="selectCorrMethod"}
+
 
 3.  Select a coexpression method (Pearson, Spearman, or MI). When
     prompted, enter a name to save your results. This name will be saved
