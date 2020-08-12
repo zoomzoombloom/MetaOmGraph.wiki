@@ -52,10 +52,8 @@ selected feature with all the other features in the list:
 The column containing the coexpression results is saved with the MOG
 project. Correlation columns can be deleted by selecting \"Remove
 Correlation\" in step
-[\[selectCorrMethod\]](#selectCorrMethod){reference-type="ref"
-reference="selectCorrMethod"}. The \"View correlation details\" option
-in step [\[selectCorrMethod\]](#selectCorrMethod){reference-type="ref"
-reference="selectCorrMethod"} shows the details (if available) about the
+2. The \"View correlation details\" option
+in step 2 shows the details (if available) about the
 computed correlation. For example, if a correlation is computed with a
 P-Value then the p-values could be seen with \"View correlation
 details\".
@@ -67,15 +65,12 @@ To remove a MOG-computed correlation:
     list of saved correlations. Select the ones which you want removed.
 ### P-value computation for correlations
 
-MOG applies a permutation test to compute the p-values for correlations.
-
-MOG uses multithreading to speed-up this intensive computation,
-processing each permuted dataset in parallel (Algorithm
-[\[alg1\]](#alg1){reference-type="ref" reference="alg1"}). MOG provides
+MOG applies a permutation test to compute the p-values for correlations. MOG uses multithreading to speed-up this intensive computation,
+processing each permuted dataset in parallel (Algorithm 1). MOG provides
 Bonferroni corrections and Benjamini--Hochberg (BH) corrections to
 adjust the p-values for multiple comparisons.
 
-[\[alg1\]]{#alg1 label="alg1"} ***---table insert here***
+![algorithm1](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/algorithm1.png)
 
 For permutation ([\[permuteData\]](#permuteData){reference-type="ref"
 reference="permuteData"} (Algorithm
