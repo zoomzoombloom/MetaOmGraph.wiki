@@ -59,7 +59,10 @@ computed correlation. For example, if a correlation is computed with a
 P-Value then the p-values could be seen with \"View correlation
 details\".
 
-To remove a MOG-computed correlation: ![removeCorr](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/removeCorr.png)
+To remove a MOG-computed correlation: 
+
+![removeCorr](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/removeCorr.png)
+
 1.  CLICK the "Statistical Analysis" button in the "Feature Metadata"
     pane menubar. Select \"Remove Correlation\". This will display a
     list of saved correlations. Select the ones which you want removed.
@@ -74,24 +77,21 @@ adjust the p-values for multiple comparisons.
 
 ![algorithm1](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/algorithm1.png)
 
-For permutation ([\[permuteData\]](#permuteData){reference-type="ref"
-reference="permuteData"} (Algorithm
-[\[alg1\]](#alg1){reference-type="ref" reference="alg1"}) ***insert refrence***
-the user can
+For permutation (Algorithm 1) the user can
 select blocks to permute the data, such that the data in the blocks are
 exchangeable under the null hypothesis. The blocks are determined by the
-expeimental design. For, example if the metadata is structured in the
-tree of Figure [\[treeEG\]](#treeEG){reference-type="ref"
-reference="treeEG"}, the user may choose to permute data only within
+experimental design. For, example if the metadata is structured in the
+tree of Figure [25](), the user may choose to permute data only within
 samples. MOG keeps a variable called \"Replicate column\" which stores a
 chosen factor, from the sample metadata, by the user (see Section
-[5.1](#SecRepsCol){reference-type="ref" reference="SecRepsCol"}).
+[5.1](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#sort-subset-transform-analyze-and-reorder-the-data)).
 
 Correlation Matrices
 --------------------
 
-![Selecting Pearson correlation matrix. ](figs/corrMat.png){#corrMat
-width="0.5\\linewidth" height="0.2\\linewidth"}
+![Selecting Pearson correlation matrix.](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/corrMat.png)
+
+*Figure 12: Selecting Pearson correlation matrix*
 
 Pairwise matrices of correlations of each feature to each other feature
 serve as the basis for clustering. This has been implemented for Pearson
@@ -99,8 +99,7 @@ and Spearman correlations.
 
 1.  To compute Pearson Correlation matrix: Select \"Differential
     correlation\" option through "Statistical Analysis --> Correlation
-    --> Pearson correlation matrix (see Figure
-    [12](#corrMat){reference-type="ref" reference="corrMat"}).
+    --> Pearson correlation matrix (see Figure 12).
 
 2.  To compute Pearson Correlation matrix: Select "Differential
     correlation" option through "Statistical Analysis --> Correlation
@@ -111,7 +110,7 @@ and Spearman correlations.
 **Note:** Computing all pairwise correlations for thousands of features
 can take significant time (minutes) depending on the number of samples.
 To compute pairwise correlations for only a given set of features, make
-a list of those features and select that list before the analysis (see
+a list of those features and select that list before the analysis (see [Feature List]()
 ).
 
 ### Differential Correlation Analysis
