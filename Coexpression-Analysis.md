@@ -5,7 +5,7 @@ associations among features or samples.
 
 All methods statistical methods are accessed by CLICKing on  ![calculator](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/accessories-calculator.png)
 
-Statistical analysis button in the menubar of the (["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane))
+Statistical analysis button in the menubar of the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane)
 
 The "Analyze" button in the menubar of the ["Sample Metadata Table pane"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-table) displays the options
 available to calculate statistical associations between and among
@@ -22,7 +22,8 @@ samples.
     random variables. MI for two discrete random variables $X$ and $Y$,
     having the joint probability p(x,y) and marginal probabilities
     p(x) and p(y) respectively, is defined as:
-    I(X;Y)=\sum_{y\in Y} \sum_{x\in X} p(x,y) log\left( \frac{p(x,y)}{p(x)p(y)} \right) *** Equation not showing***
+
+  ![probability equation](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/probabilityequation.png)
 
 Correlation Between Features 
 ----------------------------
@@ -46,8 +47,8 @@ selected feature with all the other features in the list:
     prompted, enter a name to save your results. This name will be saved
     in the ["Feature Metadata" table]().
 
-4.  The $i^{th}$ row in the column represents the computed correlation
-    value of selected feature with the $i^{th}$ feature.
+4.  The i^{th} row in the column represents the computed correlation
+    value of selected feature with the i^{th} feature.
 
 The column containing the coexpression results is saved with the MOG
 project. Correlation columns can be deleted by selecting \"Remove
@@ -58,11 +59,12 @@ computed correlation. For example, if a correlation is computed with a
 P-Value then the p-values could be seen with \"View correlation
 details\".
 
-To remove a MOG-computed correlation:
-
+To remove a MOG-computed correlation: ![removeCorr](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/removeCorr.png)
 1.  CLICK the "Statistical Analysis" button in the "Feature Metadata"
     pane menubar. Select \"Remove Correlation\". This will display a
     list of saved correlations. Select the ones which you want removed.
+
+
 ### P-value computation for correlations
 
 MOG applies a permutation test to compute the p-values for correlations. MOG uses multithreading to speed-up this intensive computation,
