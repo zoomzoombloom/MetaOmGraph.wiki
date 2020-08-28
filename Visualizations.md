@@ -16,7 +16,8 @@ their relative levels of expression across the samples.)
 
 To create a line chart:
 
-1.  Select rows to plot from the . E.g., to get a set of desired genes
+
+1.  Select rows to plot from the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane). E.g., to get a set of desired genes
     do a statistical analysis so genes highly correlated to your gene of
     interest will be at the top of the chart, make a custom list, or
     filter based on a characteristic of interest.
@@ -25,10 +26,12 @@ To create a line chart:
     MOG for big datasets. E.g., don't try to plot hundreds or thousands
     of genes at once.
 
-2.  CLICK Plot$->$Selected Rows$->$Line Chart from the menubar at the
-    top of the ,
+![selectLinecart](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectlinechart.png)
 
-3.  
+2.  CLICK Plot-->Selected Rows-->Line Chart from the menubar at the
+    top of the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) 
+
+3.  ![lineChartDisp](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/lineChartDisp.png)
 
 A new window containing the line chart appears with:
 
