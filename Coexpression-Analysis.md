@@ -115,12 +115,13 @@ a list of those features and select that list before the analysis (see [Feature 
 
 ### Differential Correlation Analysis
 
-![Selecting differential correlation. ](figs/diffCorr.png){#diffCorr
-width="0.5\\linewidth" height="0.2\\linewidth"}
+![Selecting differential correlation.](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/diffCorr.png)
+
+*Figure 13 Selecting differential correlation.*
 
 MOG can test whether features are differentially correlated between two
-groups using Fisher transformation method. Differential correlations
-means that the patterns of coexpression in a group of samples differs
+groups using the Fisher transformation method. Differential correlations
+means that the patterns of coexpression in a group of samples differ
 from that in a different group of samples. Features with differential
 correlation may reveal changes in biological interactions under
 different sets of conditions.
@@ -129,29 +130,25 @@ To compute differential correlation for a given feature under between
 two groups of samples:
 
 1.  Select \"Differential correlation\" option through "Statistical
-    Analysis $->$ Correlation $->$ Differential correlation $->$ New
-    Differential Correlation (see Figure
-    [13](#diffCorr){reference-type="ref" reference="diffCorr"}).
+    Analysis --> Correlation --> Differential correlation --> New
+    Differential Correlation (see Figure 13).
 
 2.  A dialog identical to will appear.
 
-3.  Add samples to the groups (see ).
+3.  Add samples to the groups (see ["Differential Expression Analysis" window](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Differential-Expression-Analysis#differential-expression-analysis.))
 
 4.  CLICK OK. The results will be displayed in a new window.
 
 To compute differential correlation from existing Pearson's correlation
 columns:
 
-1.  Select \"Differential correlation\" option through "Statistical
-    Analysis $->$ Correlation $->$ Differential correlation $->$ From
-    Existing Columns (see Figure [13](#diffCorr){reference-type="ref"
-    reference="diffCorr"}).
+1.  Select "Differential correlation" option through "Statistical
+    Analysis --> Correlation --> Differential correlation --> From
+    Existing Columns (see Figure 13).
 
-2.  Select the first correlation column and enter *N1* which is the
-    number of samples used in the calculation.
+2.  Select the first correlation column and enter *N1* which is the number of samples used in the calculation.
 
-3.  Select the second correlation column and enter *N2* which is the
-    number of samples used in the calculation.
+3.  Select the second correlation column and enter *N2* which is the number of samples used in the calculation.
 
 4.  The results will be displayed in a new window.
 
@@ -169,14 +166,18 @@ Correlation between samples can reveal how similar various different
 samples are to one another other. This can be helpful in revealing
 the similarity between samples from different biological groups and
 evaluating the importance of technical effects. It also can determine
-whether a set of \"replicates\" are similar or very diverse
+whether a set of "replicates" are similar or very diverse
 
 To find the correlation between selected samples:
 
-1.  In the , select the required rows (each row represents a sample).
+![metarowSelection](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/metarowSelection.png)
 
-2.  In the menubar, select the \"Analyze\" option and choose appropriate
-    method.
+1.  In the ["Sample Metadata Table pane"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-table) , select the required rows (each row represents a sample).
 
-3.  The results are displayed in a new window. The results could be
-    saved to file by going to File --> Export.
+![selectanalyze](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectanalyze.png)
+
+2. In the ["Sample Metadata Table pane"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-table) menubar, select the "Analyze" option and choose the appropriate method.
+
+![sampleCorrRes](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/sampleCorrRes.png)
+
+3.  The results are displayed in a new window. The results could be saved to file by going to File --> Export.
