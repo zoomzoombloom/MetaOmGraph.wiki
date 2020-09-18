@@ -44,8 +44,8 @@ A new window containing the line chart appears with:
 
 ### The Line Chart Display Area
 
-![Line Chart Display Area. ](figs/lcdispArea.png){#lcDispArea
-width="0.9\\linewidth" height="0.45\\linewidth"}
+![Line Chart Display Area. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/lcdispArea.png)
+*Figure 14 line Chart Display Area*
 
 The X-axis represents the samples and the Y-axis represents the value of
 each feature. Each line is a *series* of connected points that
@@ -59,20 +59,17 @@ HOVER a mouse over data points to reveal the metadata associated with
 that sample.
 
 CLICK the mouse on a data point to show the metadata for that sample in
-the (Figure [14](#lcDispArea){reference-type="ref"
-reference="lcDispArea"}).
+the ["Sample MetaData tree"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane).
 
 DOUBLE-CLICK the mouse on a line to open a window to change the color of
 that gene/feature.
 
-### Line Chart Toolbar {#lctoolbar}
+### Line Chart Toolbar
 
-The line chart toolbar (Figure [15](#lcToolbar){reference-type="ref"
-reference="lcToolbar"}) lets a user customize, interact with, and export
+The line chart toolbar  lets a user customize, interact with, and export
 the chart.
 
-![Line Chart Toolbar. ](figs/lctbarpng.png){#lcToolbar
-width="1\\linewidth" height="0.04\\linewidth"}
+![Line Chart Toolbar. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/lctbarpng.png)
 
 Toolbar components are:
 
