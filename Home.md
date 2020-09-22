@@ -9,6 +9,11 @@ Author:
   <div align="center">and Genetics, Development, and Cell Biology </div>
  <div align="center"> Iowa State University</div>
 
+<br />
+
+Citation: [Urminder Singh, Manhoi Hur, Karin Dorman, Eve Syrkin Wurtele, MetaOmGraph: a workbench for interactive exploratory data analysis of large expression datasets, Nucleic Acids Research, Volume 48, Issue 4, 28 February 2020, Page e23,](https://academic.oup.com/nar/article/48/4/e23/5709708)
+
+
 ---
 ![](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MOG_guide_cover.png)
 **MOG is straightforward to use.** **(Left)** Colleague Dr. Nemi Wurtele
