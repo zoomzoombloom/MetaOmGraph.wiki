@@ -73,12 +73,12 @@ the chart.
 
 Toolbar components are:
 
-1.  Set properties: Opens a new dialog box to change chart background
+1.  ![document-properties](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/document-properties.png)Set properties: Opens a new dialog box to change chart background
     color, fonts, and axis labels.
 
 2.  Export: Exports the chart as a *.png* file. **Note** The user can
     enter dimensions of image to determine resolution (e.g. for
-    publication).
+    publication)
 
 3.  Print: Opens a dialog box to print chart.
 
