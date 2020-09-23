@@ -76,45 +76,43 @@ Toolbar components are:
 1.  ![document-properties](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/document-properties.png)Set properties: Opens a new dialog box to change chart background
     color, fonts, and axis labels.
 
-2.  Export: Exports the chart as a *.png* file. **Note** The user can
-    enter dimensions of image to determine resolution (e.g. for
-    publication)
+2.  ![document-save-as](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/document-save-as.png)Export: Exports the chart as a *.png* file. **Note** The user can enter dimensions of image to determine resolution (e.g. for publication)
 
-3.  Print: Opens a dialog box to print chart.
+3.  ![document-print](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/document-print.png)Print: Opens a dialog box to print chart.
 
-4.  +Zoom: Zooms in both axes.
+4.  ![zoom-in](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/zoomin16.png)+Zoom: Zooms in both axes.
 
-5.  -Zoom: Zooms out both axes.
+5.  ![]()-Zoom: Zooms out both axes.
 
-6.  Reset Zoom: Fits the entire chart in the display area.
+6.  ![]()Reset Zoom: Fits the entire chart in the display area.
 
-7.  Data points: Toggles visible data points.
+7.  ![]()Data points: Toggles visible data points.
 
-8.  Legend: Toggle visible legend.
+8.  ![]()Legend: Toggle visible legend.
 
-9.  Clears any markers in the chart. (See
+9.  ![]()Clears any markers in the chart. (See
     [\[chartmarker\]](#chartmarker){reference-type="ref"
     reference="chartmarker"}) [\[clearmarker\]]{#clearmarker
     label="clearmarker"}
 
-10. Metadata: Displays the metadata from the pane, for selected sample.
+10. ![]()Metadata: Displays the metadata from the pane, for selected sample.
 
-11. Sort/group. Pull-down menu contains many options for sorting and
+11. ![]()Sort/group. Pull-down menu contains many options for sorting and
     grouping the chart. (See
 
-12. Interactively select and save chart data to .png file.
+12. ![]()Interactively select and save chart data to .png file.
 
-13. Adjust slider to change lengths of x-axis labels.
+13. ![]()Adjust slider to change lengths of x-axis labels.
 
-14. Change X-Axis labels: Lists metadata headers and replaces X-Axis
+14. ![]()Change X-Axis labels: Lists metadata headers and replaces X-Axis
     label with user-selected header. [\[changexaxis\]]{#changexaxis
     label="changexaxis"}
 
-15. Color: Choose a new color scheme for all series.
+15. ![]()Color: Choose a new color scheme for all series.
 
-16. Line thickness: Adjust this spinner to alter line thickness.
+16. ![]()Line thickness: Adjust this spinner to alter line thickness.
 
-17. Annotation: Write a custom annotation on the chart.
+17.![]()Annotation: Write a custom annotation on the chart.
 
 ### Line Chart Status Bar
 
