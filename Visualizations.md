@@ -90,12 +90,12 @@ Toolbar components are:
 
 8.  ![Legend](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/legend16.png) Legend: Toggle visible legend.
 
-9.  ![]()Clears any markers in the chart. (See 7.1.4)[]
+9.  ![popup](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/popup16.png) Clears any markers in the chart [see 7.1.4](
     
-10. ![]()Metadata: Displays the metadata from the pane, for selected sample.
+10. ![dialog-light](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/dialog-information.png)Metadata: Displays the metadata from the pane, for selected sample.
 
-11. ![]()Sort/group. Pull-down menu contains many options for sorting and
-    grouping the chart. (See
+11. ![sortIcon](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/sorticon16.png)Sort/group. Pull-down menu contains many options for sorting and
+    grouping the chart.
 
 12. ![]()Interactively select and save chart data to .png file.
 
