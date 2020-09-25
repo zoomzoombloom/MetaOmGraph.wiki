@@ -179,7 +179,7 @@ To create a line chart with averaged replicates:
 
 ![linechart w averaged rep](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectlinechartavg.png)
 
-2.  In the menubar located at the top in the , CLICK Plot -->Selected
+2.  In the menubar located at the top of the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), CLICK Plot -->Selected
     Rows -->Line Chart with Averaged Replicates. Choose \"default
     grouping\" to average the samples under the default metadata header.
     To choose a different grouping, CLICK \"Choose grouping\".
@@ -200,13 +200,16 @@ multiple features (pairwise) in a scatter plot.
 To create a scatter plot with selected features, perform the following
 steps:
 
-![selects Scatter](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectscatter.png)
 
-1.  In the , select rows to plot. **Note:** Selecting hundreds of rows
+1.  In the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), select rows to plot. **Note:** Selecting hundreds of rows
     will slow down the performance of MOG.
 
-2.  In the menubar at the top of the , CLICK Plot -->Selected Rows
+![row selection](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/rowSelection.png)
+
+2.  In the menubar at the top of the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) , CLICK Plot -->Selected Rows
     --->Scatter Plot.
+
+![selects Scatter](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectscatter.png)
 
 3.  A new frame containing the scatter plot is displayed. Each color in
     the scatter plot compares the values for a different pair of
@@ -217,39 +220,52 @@ steps:
     of the scatter plot is similar to that of the thus a user can
     interact with the data and metadata in multiple ways.
 
+![splotdisp](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/splotDisp.png)
+
+
+
 Box Plot
 --------
 
 A box plot helps understand the distribution of the data. MOG can plot
 multiple box plots side-by-side, for direct comparisons.
 
-To create a box plots:
+To create a box plot:
 
-1.  In the , select rows to plot the in the chart. **Note** Selecting
+![row selection](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/rowSelection.png)
+
+1.  In the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) , select rows to plot the in the chart. **Note** Selecting
     too many rows may slow down the performance of MOG.
 
-2.  In the menubar located at the top in the , CLICK Plot $->$Selected
-    Rows $->$Box Plot.
+2.  In the menubar located at the top in the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) , CLICK Plot -->Selected
+    Rows -->Box Plot.
+
+![selectboxplot](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectboxplot.png)
 
 3.  A box plot is displayed in a new frame. The toolbar of box plots is
-    similar to that of .
+    similar to that of line chart.
+
+![boxplot_display](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/boxplotDisp.png)
 
 Histogram
 ---------
 
 The histograms visualize the distribution of values in a dataset for
 selected feature(s). MOG can plot histograms for multiple features
-side-by-side, which facilitates direct comparison.
+side-by-side, which facilitates a direct comparison.
 
 To create a histogram:
 
-1.  In the , select the rows to plot. **Note** Selecting too many rows
+![row selection](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/rowSelection.png)
+
+1.  In the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), select the rows to the plot. **Note** Selecting too many rows
     may slow down the performance of MOG.
 
-2.  In the menubar at the top in the , CLICK Plot $->$Selected Rows
-    $->$Histogram.
+2.  In the menubar at the top in the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), CLICK Plot -->Selected Rows-->Histogram.
 
-3.  A histogram is displayed in a new window. In the histogram shown,
+![selecthistogram](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selecthist.png)
+
+3.   A histogram is displayed in a new window. In the histogram shown,
     four genes were selected for plotting. Each color represents the
     distribution of a particular gene. Bin size was 100 samples. The
     green gene has a broader distribution and is more highly expressed.
@@ -261,20 +277,20 @@ The toolbar of the histogram plot is similar to that of the . The number
 of bins the data points are grouped in can be changed by CLICKing the
 button at the bottom of the window.
 
+![display histogram](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/histDisp.png)
+
 Volcano Plot
 ------------
 
 The volcano plot is a scatterplot that visualizes the statistical
 significance (P-value) that two features are differentially expressed
 (on the Y-axis) versus the fold-change between the two features (on the
-X-axis) (see Figure [18](#volcanoplot){reference-type="ref"
-reference="volcanoplot"}). The user can select which sets of samples to
-compare (e.g., all *leaf* samples versus all *root* samples). Section
+X-axis) (see Figure 18). The user can select which sets of samples to
+compare (e.g., all *leaf* samples versus all *root* samples). Section [Differential Expression Analysis](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Differential-Expression-Analysis#differential-expression-analysis)
 describes how to calculate differential expression (DEA) in MOG .
 
-![An example volcano plot generated using MOG.
-](figs/LIHC_DEG_vplot.png){#volcanoplot width="0.6\\linewidth"
-height="0.4\\linewidth"}
+![An example volcano plot generated using MOG](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/LIHC_DEG_vplot.png)
+*Figure 18: An example volcano plot generated using MOG*
 
 Correlation Histogram
 ---------------------
@@ -286,9 +302,9 @@ user-selected features.
 
 To plot a correlation histogram:
 
-1.  In the menubar located at the top in the , CLICK Plot
-    $->$Correlation Histogram and choose the column containing
-    correlations to be plotted.
+![ select correlation plot](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectcorrhist.png)
+
+1.  In the menubar located at the top in the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), CLICK Plot --> Correlation Histogram and choose the column containing correlations to be plotted.
 
 2.  A correlation histogram plot is displayed in a new window. This
     correlation histogram shows the distribution of pairwise Spearman
