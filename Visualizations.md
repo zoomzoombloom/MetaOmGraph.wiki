@@ -90,31 +90,29 @@ Toolbar components are:
 
 8.  ![Legend](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/legend16.png) Legend: Toggle visible legend.
 
-9.  ![popup](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/popup16.png) Clears any markers in the chart [see 7.1.4](
+9.  ![popup](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/popup16.png) Clears any markers in the chart [see 7.1.4](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#line-chart-status-bar)
     
 10. ![dialog-light](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/dialog-information.png)Metadata: Displays the metadata from the pane, for selected sample.
 
 11. ![sortIcon](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/sorticon16.png)Sort/group. Pull-down menu contains many options for sorting and
     grouping the chart.
 
-12. ![]()Interactively select and save chart data to .png file.
+12. ![excel](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/excel16.png)Interactively select and save chart data to .png file.
 
-13. ![]()Adjust slider to change lengths of x-axis labels.
+13. ![slider](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/slider.png) Adjust slider to change lengths of x-axis labels.
 
 14. ![]()Change X-Axis labels: Lists metadata headers and replaces X-Axis
-    label with user-selected header. [\[changexaxis\]]{#changexaxis
-    label="changexaxis"}
+    label with user-selected header.
+15. ![palette](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/palette16x16.png) Color: Choose a new color scheme for all series.
 
-15. ![]()Color: Choose a new color scheme for all series.
-
-16. ![]()Line thickness: Adjust this spinner to alter line thickness.
+16. ![spinner](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/spinner.png) Line thickness: Adjust this spinner to alter line thickness.
 
 17.![]()Annotation: Write a custom annotation on the chart.
 
 ### Line Chart Status Bar
 
-![Line Chart Status Bar. ](figs/lcToolbar/lcStbar.png){#lcSbar
-width="1\\linewidth" height="0.03\\linewidth"}
+![Line Chart Status Bar. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/lcStbar.png)
+*Figure 16: Line Chart Status Bar.*
 
 The line chart status bar (bottom of chart) displays information about
 the selected data point in the chart:
@@ -135,11 +133,9 @@ the selected data point in the chart:
 ### Sort and Group Line Chart
 
 Lets the user explore the data by quickly reordering it and grouping it
-in different ways (see Figure [17](#grpbyMD){reference-type="ref"
-reference="grpbyMD"}):
+in different ways (see Figure 17)
 
-![Group line chart by metadata. ](figs/grpByMD.png){#grpbyMD
-width="0.4\\linewidth" height="0.6\\linewidth"}
+![Group line chart by metadata. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/grpByMD.png)
 
 -   Default: Sorts the x-axis by the order of the samples in the .mog
     file.
@@ -148,21 +144,18 @@ width="0.4\\linewidth" height="0.6\\linewidth"}
     identifiers of the samples.
 
 -   X-axis labels: Sorts the x-axis by the current x-axis labels. X-axis
-    labels can be changed through the of the line chart toolbar.
+    labels can be changed through the [line chart toolbar](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations/_edit#line-chart-toolbar) of the line chart toolbar
 
 -   Expression level: Sorts the x-axis by the decreasing order of the
     series selected from the pull-down menu.
 
 -   Group by Metadata: Groups the chart by categories in the metadata.
-    CLICK the Sort/group button in the to open the menu and choose
-    \"Group by Metadata\". Different categories may be combined to get
-    multiple groupings by selecting the \"More\...\" option (see Figure
-    [17](#grpbyMD){reference-type="ref" reference="grpbyMD"}).
+    CLICK the Sort/group button in the [line chart toolbar](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations/_edit#line-chart-toolbar) to open the menu and choose \"Group by Metadata\". Different categories may be combined to get
+    multiple groupings by selecting the \"More\...\" option (see Figure 17).
 
     **Note:** each time a grouping operation is performed, the groups in
     the chart are displayed using markers. The markers remain in the
-    chart unless cleared by the user using the or another grouping is
-    chosen. [\[chartmarker\]]{#chartmarker label="chartmarker"}
+    chart unless cleared by the user using the  [line chart toolbar](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations/_edit#line-chart-toolbar) or another grouping is chosen. 
 
 -   Group by Query: Groups the samples by selected metadata. CLICK to
     open the search panel and create a metadata query for grouping.
@@ -174,20 +167,24 @@ Line Chart with Averaged Replicates
 -----------------------------------
 
 A line chart with averaged replicates is a line chart in which the data
-of replicates is averaged the data before plotting. Section
-[5.1](#SecRepsCol){reference-type="ref" reference="SecRepsCol"}
+of replicates is averaged the data before plotting. Section 5.1 
 describes how to specify a **factor** for replicates in the sample
 metadata.
 
+![row selection](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/rowSelection.png)
+
 To create a line chart with averaged replicates:
 
-1.  In the , select rows to plot. **Note**: Selecting too many rows may
-    slow down the performance of MOG.
+1.  In the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane) , select rows to plot. **Note**: Selecting too many rows may slow down the performance of MOG.
 
-2.  In the menubar located at the top in the , CLICK Plot $->$Selected
-    Rows $->$Line Chart with Averaged Replicates. Choose \"default
+![linechart w averaged rep](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectlinechartavg.png)
+
+2.  In the menubar located at the top in the , CLICK Plot -->Selected
+    Rows -->Line Chart with Averaged Replicates. Choose \"default
     grouping\" to average the samples under the default metadata header.
     To choose a different grouping, CLICK \"Choose grouping\".
+
+![linechartAVGDisp](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/lineChartAVGDisp.png)
 
 3.  A line chart with means +- standard deviations of each value for
     each feature is displayed.
@@ -203,11 +200,13 @@ multiple features (pairwise) in a scatter plot.
 To create a scatter plot with selected features, perform the following
 steps:
 
+![selects Scatter](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectscatter.png)
+
 1.  In the , select rows to plot. **Note:** Selecting hundreds of rows
     will slow down the performance of MOG.
 
-2.  In the menubar at the top of the , CLICK Plot $->$Selected Rows
-    $->$Scatter Plot.
+2.  In the menubar at the top of the , CLICK Plot -->Selected Rows
+    --->Scatter Plot.
 
 3.  A new frame containing the scatter plot is displayed. Each color in
     the scatter plot compares the values for a different pair of
