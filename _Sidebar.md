@@ -22,6 +22,8 @@
 
 [11. Change Project Properties and MOG Properties](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Change-Project-Properties-and-MOG-Properties) 
 
+[12. Reproducibility](https://github.com/zoomzoombloom/MetaOmGraph/wiki/12.-reproducibility)
+
 # 2. The BASICS
  [ 2.1 Download MOG](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Basics:-Downloading--Using#download-mog)
 
@@ -38,7 +40,7 @@
 
 
 # Sort, Subset, transform, analyze, and reorder the Data
-[5.1  Choosing the Replicate Column](Local-test)
+[5.1  Choosing the Replicate Column]()
 
 [ 5.2 Transform Data]()
 
@@ -82,7 +84,7 @@
 
 [9.2 Start a new project]()
 
-# Interface to R
+# 10. Interface to R
 
 [10.1 R script Format]()
 
