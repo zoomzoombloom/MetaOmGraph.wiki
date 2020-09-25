@@ -73,28 +73,25 @@ the chart.
 
 Toolbar components are:
 
-1.  ![document-properties](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/document-properties.png)Set properties: Opens a new dialog box to change chart background
+1.  ![document-properties](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/document-properties.png) Set properties: Opens a new dialog box to change chart background
     color, fonts, and axis labels.
 
-2.  ![document-save-as](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/document-save-as.png)Export: Exports the chart as a *.png* file. **Note** The user can enter dimensions of image to determine resolution (e.g. for publication)
+2.  ![document-save-as](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/document-save-as.png) Export: Exports the chart as a *.png* file. **Note** The user can enter dimensions of image to determine resolution (e.g. for publication)
 
-3.  ![document-print](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/document-print.png)Print: Opens a dialog box to print chart.
+3.  ![document-print](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/document-print.png) Print: Opens a dialog box to print chart.
 
-4.  ![zoom-in](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/zoomin16.png)+Zoom: Zooms in both axes.
+4.  ![zoom-in](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/zoomin16.png) +Zoom: Zooms in both axes.
 
-5.  ![]()-Zoom: Zooms out both axes.
+5.  ![zoom-out](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/zoomout16.png) -Zoom: Zooms out both axes.
 
-6.  ![]()Reset Zoom: Fits the entire chart in the display area.
+6.  ![default zoom](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/system-search.png) Reset Zoom: Fits the entire chart in the display area.
 
-7.  ![]()Data points: Toggles visible data points.
+7.  ![Data Point](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/silkshapes.png) Data points: Toggles visible data points.
 
-8.  ![]()Legend: Toggle visible legend.
+8.  ![Legend](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/legend16.png) Legend: Toggle visible legend.
 
-9.  ![]()Clears any markers in the chart. (See
-    [\[chartmarker\]](#chartmarker){reference-type="ref"
-    reference="chartmarker"}) [\[clearmarker\]]{#clearmarker
-    label="clearmarker"}
-
+9.  ![]()Clears any markers in the chart. (See 7.1.4)[]
+    
 10. ![]()Metadata: Displays the metadata from the pane, for selected sample.
 
 11. ![]()Sort/group. Pull-down menu contains many options for sorting and
