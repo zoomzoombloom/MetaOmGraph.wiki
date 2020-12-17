@@ -36,6 +36,7 @@
 
 # 4. The Main MOG GUI	
  [4.1  Save a current project](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#save-a-current-projectSave)
+
  [4.2  Open an existing project](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#open-an-existing-project)
 
 
