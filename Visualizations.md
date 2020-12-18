@@ -70,6 +70,7 @@ The line chart toolbar  lets a user customize, interact with, and export
 the chart.
 
 ![Line Chart Toolbar. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/lctbarpng.png)
+*Figure 15: Line Chart Toolbar*
 
 Toolbar components are:
 
@@ -136,6 +137,7 @@ Lets the user explore the data by quickly reordering it and grouping it
 in different ways (see Figure 17)
 
 ![Group line chart by metadata. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/grpByMD.png)
+*Figure 17: Group line chart by metadata*
 
 -   Default: Sorts the x-axis by the order of the samples in the .mog
     file.
