@@ -11,25 +11,25 @@ to the user.
 
 Perform a DEA:
 
-1.  From the parent window menubar, CLICK \"Tools $->$ Differential
-    Expression Analysis $->$ Perform DEA\". This will open the .
+![DEAMenu](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/DEAMenu.png)
+1.  From the parent window menubar, CLICK \"Tools --> Differential
+    Expression Analysis --> Perform DEA\". This will open the [”Differential Expression Analysis” window](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Differential-Expression-Analysis/_edit#differential-expression-analysis-window).
 
-2.  In the select two sample groups and a feature list. CLICK OK to
+2.  In the [”Differential Expression Analysis” window](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Differential-Expression-Analysis/_edit#differential-expression-analysis-window) select two sample groups and a feature list. CLICK OK to
     start the analysis.
 
 3.  The results will be displayed in a .
 
-Differential Expression Analysis window {#DEAwindow}
+Differential Expression Analysis window
 ---------------------------------------
 
-The provides the interface to select the groups and features for
+The [”Differential Expression Analysis” window](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Differential-Expression-Analysis/_edit#differential-expression-analysis-window) provides the interface to select the groups and features for
 differential expression analysis, and to choose and run the DEA.
 
 ![Differential Expression Analysis Window.
-](figs/DEAWindow.png){#DEAWindow width="0.8\\linewidth"
-height="0.6\\linewidth"}
+](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/DEAWindow.png)
 
-The has the components (left to right, top to bottom):
+The [”Differential Expression Analysis” window](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Differential-Expression-Analysis/_edit#differential-expression-analysis-window). has the components (left to right, top to bottom):
 
 1.  Checkbox: Saves the DEA results to the MOG project. **Note** the MOG
     project also must be saved in-order to retrieve the saved DEA
