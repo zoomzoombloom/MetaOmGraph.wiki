@@ -137,6 +137,7 @@ Lets the user explore the data by quickly reordering it and grouping it
 in different ways (see Figure 17)
 
 ![Group line chart by metadata. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/grpByMD.png)
+
 *Figure 17: Group line chart by metadata*
 
 -   Default: Sorts the x-axis by the order of the samples in the .mog
@@ -245,7 +246,7 @@ To create a box plot:
 ![selectboxplot](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/selectboxplot.png)
 
 3.  A box plot is displayed in a new frame. The toolbar of box plots is
-    similar to that of line chart.
+    similar to that of [line chart toolbar](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations/_edit#line-chart-toolbar).
 
 ![boxplot_display](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/boxplotDisp.png)
 
@@ -275,7 +276,7 @@ To create a histogram:
     obscured. CLICKing on that particular gene will bring its values to
     the forefront.
 
-The toolbar of the histogram plot is similar to that of the . The number
+The toolbar of the histogram plot is similar to that of the [line chart toolbar](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations/_edit#line-chart-toolbar). The number
 of bins the data points are grouped in can be changed by CLICKing the
 button at the bottom of the window.
 
@@ -291,7 +292,8 @@ X-axis) (see Figure 18). The user can select which sets of samples to
 compare (e.g., all *leaf* samples versus all *root* samples). Section [Differential Expression Analysis](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Differential-Expression-Analysis#differential-expression-analysis)
 describes how to calculate differential expression (DEA) in MOG .
 
-![An example volcano plot generated using MOG](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/LIHC_DEG_vplot.png)
+<img src="https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/LIHC_DEG_vplot.png" width="350" height="350">
+
 *Figure 18: An example volcano plot generated using MOG*
 
 Correlation Histogram
@@ -308,7 +310,10 @@ To plot a correlation histogram:
 
 1.  In the menubar located at the top in the ["Feature metadata" pane.](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-sample-metadata-tree-pane), CLICK Plot --> Correlation Histogram and choose the column containing correlations to be plotted.
 
-2.  A correlation histogram plot is displayed in a new window. This
+2.
+<img src="https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/corrhistDisp.png" width="370" height="370">
+
+A correlation histogram plot is displayed in a new window. This
     correlation histogram shows the distribution of pairwise Spearman
     correlation values for a user-selected gene compared to all other
     genes. Bin size is 10.
