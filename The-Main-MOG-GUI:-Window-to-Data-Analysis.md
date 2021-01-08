@@ -83,6 +83,7 @@ Filter: Type into the *textfield* to filter the Feature Metadata
         reversed. See( [section 5.3](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#renaming-list)) for details.
 
 ![Sample Metadata Tree pane. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/SampMDTree2.png)
+
 *Figure 5: Sample Metadata Tree pane*
 
 **Tree panel**:   The left panel is a hierarchical representation of the sample
