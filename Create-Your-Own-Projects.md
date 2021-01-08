@@ -8,7 +8,7 @@ create projects and interact with the project data.
 Input format
 ------------
 
-![MOG input data format. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MOG_dataformat.png)
+![MOG input data format.](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MOG_dataformat.png)
 
 *Figure 21: MOG input data format*
 
@@ -51,24 +51,22 @@ Start a new project
 To start a new MOG project from the welcome dialog, follow the following
 steps:
 
-![Create New Project dialog. ](figs/2npd.png){#npd
-width="0.6\\linewidth" height="0.5\\linewidth"}
+![Create New Project dialog. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/2npd.png)
+
+*Figure 22: Create New Project dialog*
 
 1.  CLICK on the \"From a delimited text file\" option located in the
-    upper-left quadrant of the . CLICKing this option will create
-    another dialog titled (see Figure [22](#npd){reference-type="ref"
-    reference="npd"}).
+    upper-left quadrant of the ["Welcome Dialog" ](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Basics:-Downloading--Using#start-metaomgraph). CLICKing this option will create
+    another dialog titled (see Figure [22]).
 
-2.  In the dialog CLICK the \"Browse\" button next to \"Data File\" to
+2.  In the ["Create New Project"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-create-new-project-dialog) dialog CLICK the \"Browse\" button next to \"Data File\" to
     locate the data file.
 
-3.  (Optional) In the dialog CLICK the \"Browse\" button next to
+3.  (Optional) In the ["Create New Project"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-create-new-project-dialog) dialog CLICK the \"Browse\" button next to
     \"Metadata\" to locate the metadata file.
-    [\[stepReadMD\]]{#stepReadMD label="stepReadMD"}
 
 4.  Under the \"Feature Metadata Columns\" section, enter the number of
-    present in the data file (see Section
-    [9.1](#dataformat){reference-type="ref" reference="dataformat"}).
+    ["feature metadata columns"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#input-format) present in the data file (see Section [9.1]).
 
 5.  In the delimiter section select the correct delimiter for the data
     and the metadata files.
@@ -81,8 +79,7 @@ width="0.6\\linewidth" height="0.5\\linewidth"}
 
 ### The \"Import Metadata\" window
 
-![MOG read metadata window. ](figs/readMD.png){#readMD
-width="0.9\\linewidth" height="0.7\\linewidth"}
+![MOG read metadata window. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/readMD.png)
 
 If metadata file was provided in step
 [\[stepReadMD\]](#stepReadMD){reference-type="ref"
