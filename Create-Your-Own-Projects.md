@@ -8,8 +8,9 @@ create projects and interact with the project data.
 Input format
 ------------
 
-![MOG input data format. ](figs/MOG_dataformat.png){#fig3
-width="\\linewidth" height="0.5\\linewidth"}
+![MOG input data format. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MOG_dataformat.png)
+
+*Figure 21: MOG input data format*
 
 After starting MOG, the user can read their own data and metadata using
 MOG. The data and metadata should be present in two separate files which
@@ -17,25 +18,24 @@ are in text-delimited format. The supported delimiter characters are
 tab, comma, semicolon and space.
 
 Both data and metadata files should be in a specific delimited format
-(see Figure [21](#fig3){reference-type="ref" reference="fig3"}). The
+(see Figure [21]). The
 data file is a matrix containing the measured expression values of the
 features (rows) over the samples (columns). For example: expression of
 genes (each gene is a feature) over a number of microarray studies;
 transcript counts (each transcript is a feature) over multiple RNA-Seq
 runs. The file can have first *I* columns as feature metadata columns
-(Figure [21](#fig3){reference-type="ref" reference="fig3"}) which can
-have information about the features. For genes these might be: name,
+(Figure [21]) which can have information about the features. For genes these might be: name,
 phylostratum, description, protein encoded, tertiary structure of
-encoded protein, gene type etc. The first $I$ columns are **feature
+encoded protein, gene type etc. The first I columns are **feature
 metadata columns**; the first column is a unique ID for each row (here,
-gene symbol). The latter ($S$) columns contain expression values of $F$
-features over $S$ samples.
+gene symbol). The latter (S) columns contain expression values of F
+features over S samples.
 
 A metadata file should be a delimited text file with rows as samples and
-columns as metadata attributes. It is a matrix of $S$ rows by $M$
-columns (Figure [21](#fig3){reference-type="ref" reference="fig3"}).
+columns as metadata attributes. It is a matrix of S rows by M
+columns (Figure [21]).
 Each row in the sample metadata file corresponds to a sample in the
-expression data file. The $M$ columns are the metadata attributes of
+expression data file. The M columns are the metadata attributes of
 each experimental analysis (e.g., run for RNA-Seq data, chip for
 microarray data). A column, in the metadata file, contains the unique
 sample IDs that link to the columns in the data matrix. This column is
