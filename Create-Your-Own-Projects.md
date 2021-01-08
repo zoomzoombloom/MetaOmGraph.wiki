@@ -82,7 +82,7 @@ steps:
 ![MOG read metadata window. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/readMD.png)
 
 If metadata file was provided in step
-3, a new window,["Import MetaData"]( will be displayed (Figure 23). This window
+3, a new window,["Import MetaData"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#the-import-metadata-window) will be displayed (Figure 23). This window
 displays a table which gives a preview of the metadata file selected.
 This window also shows basic summary of the metadata file by displaying:
 
