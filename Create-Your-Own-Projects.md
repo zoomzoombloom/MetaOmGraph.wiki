@@ -82,9 +82,7 @@ steps:
 ![MOG read metadata window. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/readMD.png)
 
 If metadata file was provided in step
-[\[stepReadMD\]](#stepReadMD){reference-type="ref"
-reference="stepReadMD"}, a new window, , will be displayed (Figure
-[23](#readMD){reference-type="ref" reference="readMD"}). This window
+3, a new window,["Import MetaData"]( will be displayed (Figure 23). This window
 displays a table which gives a preview of the metadata file selected.
 This window also shows basic summary of the metadata file by displaying:
 
