@@ -41,58 +41,59 @@
 
 
 # Sort, Subset, transform, analyze, and reorder the Data
-[5.1  Choosing the Replicate Column]()
+[5.1  Choosing the Replicate Column](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#choosing-the-replicate-column)
 
-[ 5.2 Transform Data]()
+[ 5.2 Transform Data](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#transform-data)
 
-[ 5.3 Feature Lists]()
+[ 5.3 Feature Lists](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#feature-lists)
 
-[ 5.4 Search or Filter Sample MetaData]()
+[ 5.4 Search or Filter Sample MetaData](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Sort,-subset,-transform,-analyze,-and-reorder-the-Data#search-or-filter-sample-metadata)
 
 
 
 # Coexpression Analysis
-[ 6.1 Correlation Between Features]()
+[ 6.1 Correlation Between Features](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Coexpression-Analysis#correlation-between-features)
 
-[ 6.2 Correlation Matrices]()
+[ 6.2 Correlation Matrices](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Coexpression-Analysis#correlation-matrices)
 
-[6.3 Correlation Betweeen Samples]()
+[6.3 Correlation Betweeen Samples](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Coexpression-Analysis#correlation-between-samples)
+
 # 7. Visualization 
 
-[7.1 Line Charts]()
+[7.1 Line Charts](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#line-charts)
 
-[7.2 Line Charts with Averaged Replicates]()
+[7.2 Line Charts with Averaged Replicates](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#line-chart-with-averaged-replicates)
 
-[7.3 Scatter Plot]()
+[7.3 Scatter Plot](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#scatter-plot)
 
-[7.4 Box Plot]()
+[7.4 Box Plot](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#box-plot)
 
-[7.5 Histogram]()
+[7.5 Histogram](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#histogram)
 
-[7.6 Volcano Plot]()
+[7.6 Volcano Plot](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#volcano-plot)
 
-[7.7 Correlation Histogram]()
+[7.7 Correlation Histogram](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Visualizations#correlation-histogram)
 
 # 8. Differential Expression Analysis
 
-[8.1 Differential Expression Analysis Window]()
+[8.1 Differential Expression Analysis Window](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Differential-Expression-Analysis#differential-expression-analysis-window)
 
-[8.2 Differential Expression Results Window]()
+[8.2 Differential Expression Results Window](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Differential-Expression-Analysis#differential-expression-results-window)
 
 # 9. Create Your Own Projects
 
-[9.1 Input Format]()
+[9.1 Input Format](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#input-format)
 
-[9.2 Start a new project]()
+[9.2 Start a new project](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#start-a-new-project)
 
 # 10. Interface to R
 
-[10.1 R script Format]()
+[10.1 R script Format](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Interface-to-R#r-script-format)
 
 # 11. Change Project Properties and MOG Properties
-[11.1 Projects Properties]()
+[11.1 Projects Properties](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Change-Project-Properties-and-MOG-Properties#project-properties)
 
-[11.2 MOG properties]()
+[11.2 MOG properties](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Change-Project-Properties-and-MOG-Properties#mog-properties)
 
 
 
