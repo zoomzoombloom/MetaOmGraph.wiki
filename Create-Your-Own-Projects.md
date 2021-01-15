@@ -79,64 +79,54 @@ steps:
 
 ### The \"Import Metadata\" window
 
-![MOG read metadata window. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/readMD.png)
 
 If metadata file was provided in step
 3, a new window,["Import MetaData"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#the-import-metadata-window) will be displayed (Figure 23). This window
 displays a table which gives a preview of the metadata file selected.
 This window also shows basic summary of the metadata file by displaying:
 
-Total Rows:
-
-:   This is the total number of rows in the metadata file (excluding the
+**Total Rows:**   This is the total number of rows in the metadata file (excluding the
     first row, which is treated as the header).
 
-Total Columns:
+**Total Columns:** The total number of columns in the metadata file.
 
-:   The total number of columns in the metadata file.
-
-Extra Samples:
-
-:   The number of sample IDs in the \"Sample ID column\" of the
+**Extra Samples:**   The number of sample IDs in the \"Sample ID column\" of the
     *metadata* file that don't match the sample IDs in the *data* file.
     These rows are ignored by MOG.
 
-Missing Samples:
-
-:   The number of sample IDs in the data that are missing from the
+**Missing Samples:**   The number of sample IDs in the data that are missing from the
     \"Sample ID column\" in the metadata file. MOG generates empty
     metadata for such samples.
 
 If the metadata file looks incorrect from the preview then a new
 metadata file could be loaded by performing the following steps:
 
-1.  In the window, CLICK the browse button next to the \"Metadata file\"
+![MOG read metadata window. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/readMD.png)
+
+*Figure 23: MOG read metadata window*
+
+1.  In the ["Import Metadata"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-import-metadata-window) window, CLICK the browse button next to the \"Metadata file\"
     label to select the metadata file.
 
-2.  In the window, select the delimiter for the selected metadata file.
+2.  In the ["Import Metadata"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-import-metadata-window) window, select the delimiter for the selected metadata file.
 
-3.  In the window, CLICK preview to preview the metadata file.
+3.  In the  ["Import Metadata"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-import-metadata-window) window, CLICK preview to preview the metadata file.
 
 If the data in the preview looks OK then proceed with the metadata
 import step. Perform the following steps in order to import the metadata
 into MOG:
 
-1.  In the window, select the \"Sample Id Column\" located in the
+1.  In the ["Import Metadata"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-import-metadata-window) window, select the \"Sample Id Column\" located in the
     topmost panel. The \"Sample Id Column\" is the column in the
     metadata file which contains the sample id. Although, MOG will
     automatically detect this column based on the sample ids from the
     data file the user should check if the correct column is selected.
 
 2.  CLICK \"Next\" located in the bottom most panel.
-    [\[stepNxt\]]{#stepNxt label="stepNxt"}
 
-### The \"Metadata Table to Tree\" window {#SecTabtoTree}
+### The \"Metadata Table to Tree\" window
 
-![MOG metadata table to tree window. ](figs/MDtree.png){#mdTree
-width="0.9\\linewidth" height="0.6\\linewidth"}
-
-After CLICKing \"Next\" in step
-[\[stepNxt\]](#stepNxt){reference-type="ref" reference="stepNxt"} window
+After CLICKing \"Next\" in step 2 ["Import Metadata"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-import-metadata-window) window
 will close and a new window will appear. This window provides and
 interface to interactively map the tabular metadata into a hierarchical
 tree structure.
@@ -150,7 +140,9 @@ This hierarchical structure should be based on the organization of the
 metadata elements. Public repositories such as SRA, GEO and TCGA follow
 a hierarchical metadata schema with nested metadata elements are nested.
 
-For example, consider a workflow which is structured as follows:
+![MOG metadata table to tree window.](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MDtree.png)
+
+For example, consider a workflow that is structured as follows:
 
 -   An experiment consists of multiple studies.
 
