@@ -81,8 +81,7 @@ steps:
 
 
 If metadata file was provided in step
-3, a new window,["Import MetaData"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#the-import-metadata-window) will be displayed (Figure 23). This window
-displays a table which gives a preview of the metadata file selected.
+3, a new window,["Import MetaData"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#the-import-metadata-window) will be displayed (Figure 23). This window displays a table which gives a preview of the metadata file selected.
 This window also shows basic summary of the metadata file by displaying:
 
 **Total Rows:**   This is the total number of rows in the metadata file (excluding the
@@ -126,8 +125,7 @@ into MOG:
 
 ### The \"Metadata Table to Tree\" window
 
-After CLICKing \"Next\" in step 2 ["Import Metadata"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-import-metadata-window) window
-will close and a new window will appear. This window provides and
+After CLICKing \"Next\" in step 2 ["Import Metadata"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-import-metadata-window) window will close and a new window will appear. This window provides and
 interface to interactively map the tabular metadata into a hierarchical
 tree structure.
 
@@ -142,6 +140,8 @@ a hierarchical metadata schema with nested metadata elements are nested.
 
 ![MOG metadata table to tree window.](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MDtree.png)
 
+*Figure 24: MOG metadata table to tree window.*
+
 For example, consider a workflow that is structured as follows:
 
 -   An experiment consists of multiple studies.
@@ -155,26 +155,23 @@ For example, consider a workflow that is structured as follows:
 -   Each run is actual sequencing experiment performed on a given
     biological sample.
 
-The above hypothetical structure would look like Figure
-[\[treeEG\]](#treeEG){reference-type="ref" reference="treeEG"}.
+The above hypothetical structure would look like Figure 25
+
+![hierarchy column](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/hierarchy_column.PNG)
+
+*Figure 25: An example hierarchy of metadata columns.*
 
 The window is divided into three panes:left, center and right. Each
 panes displays different types of information about the metadata.
 
-Left pane
+**Left pane:**   Shows all headers (column names) in the metadata file as a list.
 
-:   Shows all headers (column names) in the metadata file as a list.
-
-Center pane
-
-:   Shows a user-built tree structure. Initially this tree is set to
+**Center pane:**   Shows a user-built tree structure. Initially this tree is set to
     only one element, the \"Root\". The tree is built interactively by
     the user by dragging metadata headers from the left pane to the
     center pane.
 
-Right pane
-
-:   Displays the tree structure in a hierarchical structure. This tree
+**Right pane:**   Displays the tree structure in a hierarchical structure. This tree
     is generated once the \"preview\" button is CLICKed, based on the
     tree structure built by the user in the center pane.
 
@@ -194,5 +191,4 @@ the following steps in the window:
 
     \*\*\*If the data and metadata are properly formatted, MOG will then
     import the data and its metadata and a new project will be created.
-    The will be visible (Figure [3](#main){reference-type="ref"
-    reference="main"})
+    The [ ”Main MetaOmGraph” window" ](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-layout-of-the-feature-metadata-table) will be visible (Figure 3)
