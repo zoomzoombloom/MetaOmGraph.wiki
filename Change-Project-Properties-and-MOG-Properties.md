@@ -80,7 +80,7 @@ The following MOG properties can be changed from the Properties Window
 2.  MOG colors: Changes the appearance of MOG, MOG visualizations and
     MOG output. All table and background colors can be set via the
     \"Change colors\" dialog.
-![Change color Dialog](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MOGColorDialog.png)
+     ![Change color Dialog](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MOGColorDialog.png)
 
     **Load Preset** loads saved color profiles. Light, sky and dark
     profiles are provided with MOG by default.
