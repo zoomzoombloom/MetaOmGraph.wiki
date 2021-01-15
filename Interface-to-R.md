@@ -8,8 +8,8 @@ to select relevant features and samples and forward this data to an R
 script. The R script makes use of this API and uses the input data to
 perform the computations or visualizations.
 
-The R path can be set via MOG properties. See Section
-[11.2](#SecMOGProps){reference-type="ref" reference="SecMOGProps"}.
+The R path can be set via MOG properties. (See Section
+11.2)
 
 R script format
 ---------------

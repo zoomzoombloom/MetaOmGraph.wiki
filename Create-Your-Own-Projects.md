@@ -8,8 +8,9 @@ create projects and interact with the project data.
 Input format
 ------------
 
-![MOG input data format. ](figs/MOG_dataformat.png){#fig3
-width="\\linewidth" height="0.5\\linewidth"}
+![MOG input data format.](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MOG_dataformat.png)
+
+*Figure 21: MOG input data format*
 
 After starting MOG, the user can read their own data and metadata using
 MOG. The data and metadata should be present in two separate files which
@@ -17,25 +18,24 @@ are in text-delimited format. The supported delimiter characters are
 tab, comma, semicolon and space.
 
 Both data and metadata files should be in a specific delimited format
-(see Figure [21](#fig3){reference-type="ref" reference="fig3"}). The
+(see Figure [21]). The
 data file is a matrix containing the measured expression values of the
 features (rows) over the samples (columns). For example: expression of
 genes (each gene is a feature) over a number of microarray studies;
 transcript counts (each transcript is a feature) over multiple RNA-Seq
 runs. The file can have first *I* columns as feature metadata columns
-(Figure [21](#fig3){reference-type="ref" reference="fig3"}) which can
-have information about the features. For genes these might be: name,
+(Figure [21]) which can have information about the features. For genes these might be: name,
 phylostratum, description, protein encoded, tertiary structure of
-encoded protein, gene type etc. The first $I$ columns are **feature
+encoded protein, gene type etc. The first I columns are **feature
 metadata columns**; the first column is a unique ID for each row (here,
-gene symbol). The latter ($S$) columns contain expression values of $F$
-features over $S$ samples.
+gene symbol). The latter (S) columns contain expression values of F
+features over S samples.
 
 A metadata file should be a delimited text file with rows as samples and
-columns as metadata attributes. It is a matrix of $S$ rows by $M$
-columns (Figure [21](#fig3){reference-type="ref" reference="fig3"}).
+columns as metadata attributes. It is a matrix of S rows by M
+columns (Figure [21]).
 Each row in the sample metadata file corresponds to a sample in the
-expression data file. The $M$ columns are the metadata attributes of
+expression data file. The M columns are the metadata attributes of
 each experimental analysis (e.g., run for RNA-Seq data, chip for
 microarray data). A column, in the metadata file, contains the unique
 sample IDs that link to the columns in the data matrix. This column is
@@ -51,24 +51,22 @@ Start a new project
 To start a new MOG project from the welcome dialog, follow the following
 steps:
 
-![Create New Project dialog. ](figs/2npd.png){#npd
-width="0.6\\linewidth" height="0.5\\linewidth"}
+![Create New Project dialog. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/2npd.png)
+
+*Figure 22: Create New Project dialog*
 
 1.  CLICK on the \"From a delimited text file\" option located in the
-    upper-left quadrant of the . CLICKing this option will create
-    another dialog titled (see Figure [22](#npd){reference-type="ref"
-    reference="npd"}).
+    upper-left quadrant of the ["Welcome Dialog" ](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Basics:-Downloading--Using#start-metaomgraph). CLICKing this option will create
+    another dialog titled (see Figure [22]).
 
-2.  In the dialog CLICK the \"Browse\" button next to \"Data File\" to
+2.  In the ["Create New Project"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-create-new-project-dialog) dialog CLICK the \"Browse\" button next to \"Data File\" to
     locate the data file.
 
-3.  (Optional) In the dialog CLICK the \"Browse\" button next to
+3.  (Optional) In the ["Create New Project"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-create-new-project-dialog) dialog CLICK the \"Browse\" button next to
     \"Metadata\" to locate the metadata file.
-    [\[stepReadMD\]]{#stepReadMD label="stepReadMD"}
 
 4.  Under the \"Feature Metadata Columns\" section, enter the number of
-    present in the data file (see Section
-    [9.1](#dataformat){reference-type="ref" reference="dataformat"}).
+    ["feature metadata columns"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#input-format) present in the data file (see Section [9.1]).
 
 5.  In the delimiter section select the correct delimiter for the data
     and the metadata files.
@@ -81,68 +79,53 @@ width="0.6\\linewidth" height="0.5\\linewidth"}
 
 ### The \"Import Metadata\" window
 
-![MOG read metadata window. ](figs/readMD.png){#readMD
-width="0.9\\linewidth" height="0.7\\linewidth"}
 
 If metadata file was provided in step
-[\[stepReadMD\]](#stepReadMD){reference-type="ref"
-reference="stepReadMD"}, a new window, , will be displayed (Figure
-[23](#readMD){reference-type="ref" reference="readMD"}). This window
-displays a table which gives a preview of the metadata file selected.
+3, a new window,["Import MetaData"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects#the-import-metadata-window) will be displayed (Figure 23). This window displays a table which gives a preview of the metadata file selected.
 This window also shows basic summary of the metadata file by displaying:
 
-Total Rows:
-
-:   This is the total number of rows in the metadata file (excluding the
+**Total Rows:**   This is the total number of rows in the metadata file (excluding the
     first row, which is treated as the header).
 
-Total Columns:
+**Total Columns:** The total number of columns in the metadata file.
 
-:   The total number of columns in the metadata file.
-
-Extra Samples:
-
-:   The number of sample IDs in the \"Sample ID column\" of the
+**Extra Samples:**   The number of sample IDs in the \"Sample ID column\" of the
     *metadata* file that don't match the sample IDs in the *data* file.
     These rows are ignored by MOG.
 
-Missing Samples:
-
-:   The number of sample IDs in the data that are missing from the
+**Missing Samples:**   The number of sample IDs in the data that are missing from the
     \"Sample ID column\" in the metadata file. MOG generates empty
     metadata for such samples.
 
 If the metadata file looks incorrect from the preview then a new
 metadata file could be loaded by performing the following steps:
 
-1.  In the window, CLICK the browse button next to the \"Metadata file\"
+![MOG read metadata window. ](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/readMD.png)
+
+*Figure 23: MOG read metadata window*
+
+1.  In the ["Import Metadata"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-import-metadata-window) window, CLICK the browse button next to the \"Metadata file\"
     label to select the metadata file.
 
-2.  In the window, select the delimiter for the selected metadata file.
+2.  In the ["Import Metadata"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-import-metadata-window) window, select the delimiter for the selected metadata file.
 
-3.  In the window, CLICK preview to preview the metadata file.
+3.  In the  ["Import Metadata"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-import-metadata-window) window, CLICK preview to preview the metadata file.
 
 If the data in the preview looks OK then proceed with the metadata
 import step. Perform the following steps in order to import the metadata
 into MOG:
 
-1.  In the window, select the \"Sample Id Column\" located in the
+1.  In the ["Import Metadata"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-import-metadata-window) window, select the \"Sample Id Column\" located in the
     topmost panel. The \"Sample Id Column\" is the column in the
     metadata file which contains the sample id. Although, MOG will
     automatically detect this column based on the sample ids from the
     data file the user should check if the correct column is selected.
 
 2.  CLICK \"Next\" located in the bottom most panel.
-    [\[stepNxt\]]{#stepNxt label="stepNxt"}
 
-### The \"Metadata Table to Tree\" window {#SecTabtoTree}
+### The \"Metadata Table to Tree\" window
 
-![MOG metadata table to tree window. ](figs/MDtree.png){#mdTree
-width="0.9\\linewidth" height="0.6\\linewidth"}
-
-After CLICKing \"Next\" in step
-[\[stepNxt\]](#stepNxt){reference-type="ref" reference="stepNxt"} window
-will close and a new window will appear. This window provides and
+After CLICKing \"Next\" in step 2 ["Import Metadata"](https://github.com/zoomzoombloom/MetaOmGraph/wiki/Create-Your-Own-Projects/_edit#the-import-metadata-window) window will close and a new window will appear. This window provides and
 interface to interactively map the tabular metadata into a hierarchical
 tree structure.
 
@@ -155,7 +138,11 @@ This hierarchical structure should be based on the organization of the
 metadata elements. Public repositories such as SRA, GEO and TCGA follow
 a hierarchical metadata schema with nested metadata elements are nested.
 
-For example, consider a workflow which is structured as follows:
+![MOG metadata table to tree window.](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/MDtree.png)
+
+*Figure 24: MOG metadata table to tree window.*
+
+For example, consider a workflow that is structured as follows:
 
 -   An experiment consists of multiple studies.
 
@@ -168,26 +155,23 @@ For example, consider a workflow which is structured as follows:
 -   Each run is actual sequencing experiment performed on a given
     biological sample.
 
-The above hypothetical structure would look like Figure
-[\[treeEG\]](#treeEG){reference-type="ref" reference="treeEG"}.
+The above hypothetical structure would look like Figure 25
+
+![hierarchy column](https://github.com/zoomzoombloom/MetaOmGraph/blob/master/figs/hierarchy_column.PNG)
+
+*Figure 25: An example hierarchy of metadata columns.*
 
 The window is divided into three panes:left, center and right. Each
 panes displays different types of information about the metadata.
 
-Left pane
+**Left pane:**   Shows all headers (column names) in the metadata file as a list.
 
-:   Shows all headers (column names) in the metadata file as a list.
-
-Center pane
-
-:   Shows a user-built tree structure. Initially this tree is set to
+**Center pane:**   Shows a user-built tree structure. Initially this tree is set to
     only one element, the \"Root\". The tree is built interactively by
     the user by dragging metadata headers from the left pane to the
     center pane.
 
-Right pane
-
-:   Displays the tree structure in a hierarchical structure. This tree
+**Right pane:**   Displays the tree structure in a hierarchical structure. This tree
     is generated once the \"preview\" button is CLICKed, based on the
     tree structure built by the user in the center pane.
 
@@ -207,5 +191,4 @@ the following steps in the window:
 
     \*\*\*If the data and metadata are properly formatted, MOG will then
     import the data and its metadata and a new project will be created.
-    The will be visible (Figure [3](#main){reference-type="ref"
-    reference="main"})
+    The [ ”Main MetaOmGraph” window" ](https://github.com/zoomzoombloom/MetaOmGraph/wiki/The-Main-MOG-GUI:-Window-to-Data-Analysis#the-layout-of-the-feature-metadata-table) will be visible (Figure 3)
